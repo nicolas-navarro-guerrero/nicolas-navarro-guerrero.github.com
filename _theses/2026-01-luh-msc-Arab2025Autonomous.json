@@ -1,5 +1,5 @@
 ---
-tags: [thesis, master, luh, l3s, grasping, slip detection, shadow hand, tactile perception, msc, germany, man]
+tags: [thesis, master, luh, l3s, msc, man, pepper, hri, navigation]
 categories: 
 
 thumbnail: 
@@ -12,8 +12,8 @@ code:
 
 supervisors: [
       {
-        "family": "Zai El Amri",
-		"given": "Wadhah"
+        "family": "Navarro-Guerrero",
+        "given": "Nicolás"
       },
     ]
 
@@ -29,22 +29,22 @@ examiners: [
     ]
 
 citation: {
-		"id": "Kozirevs2025Seamless",
+		"id": "Arab2025Autonomous",
 		"type": "thesis",
 		"event-place": "Hanover, Germany",
 		"genre": "MSc",
 		"publisher": "Gottfried Wilhelm Leibniz Universität Hannover",
 		"publisher-place": "Hanover, Germany",
-		"title": "Seamless Sensor Translation: Enhancing Grasp Stability Detection from BioTac to DIGIT",
+		"title": "Autonomous Object Transport System for the Pepper Robot in Office Environments",
 		"author": [
 			{
-				"family": "Kozirevs",
-				"given": "Daniel"
+				"family": "Arab",
+				"given": "Mohamed Taher"
 			}
 		],
 		"issued": {
 			"year": "2026",
-			"month": "02",
+			"month": "01",
 		}
 	}
 ---
