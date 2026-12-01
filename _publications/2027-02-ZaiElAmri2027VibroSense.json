@@ -1,0 +1,44 @@
+---
+tags: [journal, tactile perception, vibrosense]
+categories: "publications"
+author: "Zai El Amri et al."
+rights: "The Authors."
+license: 
+
+thumbnail: "https://github.com/nicolas-navarro-guerrero/publications/raw/master/2027-02-ZaiElAmri2027VibroSense.jpeg"
+file: "https://www.sciencedirect.com/science/article/pii/S0921889026005439/pdfft?md5=dcce3ae352f97ba9d5c03670c1113d17&pid=1-s2.0-S0921889026005439-main.pdf"
+bibtex: "https://github.com/nicolas-navarro-guerrero/publications/raw/master/2027-02-ZaiElAmri2027VibroSense.bib"
+slides: 
+supplementary: "https://wzaielamri.github.io/publication/vibrosense"
+code: 
+
+citation: {
+		"bibtex": "ZaiElAmri2027VibroSense",
+		"type": "article-journal",
+		"abstract": "Rich contact perception is crucial for robotic manipulation, yet traditional tactile skins remain expensive and complex to integrate. This paper presents a scalable alternative: high-accuracy whole-hand touch localization via vibro-acoustic sensing. By equipping a robotic hand with seven low-cost piezoelectric microphones and leveraging an Audio Spectrogram Transformer, we decode the vibrational signatures generated during physical interaction. Extensive evaluation across stationary and dynamic tasks reveals an average localization error below 5 mm in static conditions. Furthermore, our analysis highlights the distinct influence of material properties: stiff materials (e.g., metal) excel in impulse response localization due to sharp, high-bandwidth responses, whereas textured materials (e.g., wood) provide superior friction-based features for trajectory tracking. The system demonstrates robustness to the robot’s own motion, maintaining effective tracking even during active operation. Trained with additional no-contact recordings of the moving hand, the model further distinguishes external contacts from internal motor and structural vibrations, reaching a detection accuracy of 99.0% with a false-positive rate of 0.2%. Our focus is on contact perception, enabling a robot to sense interactions with its surroundings. Our primary contribution is demonstrating that complex physical contact dynamics can be effectively decoded from simple vibrational signals, offering a viable pathway to widespread, affordable contact perception in robotics. To accelerate research, we provide our full datasets, models, and experimental setups as open-source resources.",
+		"citation-key": "ZaiElAmri2026VibroSense",
+		"container-title": "Robotics and Autonomous Systems",
+		"DOI": "10.1016/j.robot.2026.105871",
+		"ISSN": "0921-8890",
+		"journalAbbreviation": "Rob Auton Syst",
+		"license": "Open Access",
+		"page": "105871",
+		"title": "Vibro-Sense: Robust Vibration-based Impulse Response Localization and Trajectory Tracking for Robotic Hands",
+		"URL": "https://www.sciencedirect.com/science/article/pii/S0921889026005439",
+		"volume": "208",
+		"author": [
+			{
+				"family": "Zai El Amri",
+				"given": "Wadhah"
+			},
+			{
+				"family": "Navarro-Guerrero",
+				"given": "Nicolás"
+			}
+		],
+		"issued": {
+          "year": "2027",
+          "month": "02", 
+		}
+	}
+---
