@@ -82,9 +82,7 @@
 
 
 {% elsif section contains 'publications' %}
-  {% if page.relatedpapers.size != 0 or featured != 0 %}
-    <h3 class="pt-5">Featured Publications:</h3>
-    <ol>
+  {% capture featured_items %}
       {% for papers in site.publications reversed %}
         {% if  page.relatedpapers contains papers.citation.bibtex or featured contains papers.citation.bibtex %}
           <li style="padding-bottom:15px;">
@@ -99,11 +97,14 @@
           </li>
         {% endif %}
       {% endfor %}
+  {% endcapture %}
+  {% if featured_items contains '<li' %}
+    <h3 class="pt-5">Featured Publications:</h3>
+    <ol>
+      {{ featured_items }}
     </ol>
   {% endif %}
-  {% if page.relatedmedia.size > 0 %}
-    <h3 class="pt-5">Related Media:</h3>
-    <ol>
+  {% capture media_items %}
       {% for media in site.media reversed %}
         {% if  page.relatedmedia contains media.citation.id %}
           <li style="padding-bottom:15px;">
@@ -111,6 +112,11 @@
           </li>
         {% endif %}
       {% endfor %}
+  {% endcapture %}
+  {% if media_items contains '<li' %}
+    <h3 class="pt-5">Related Media:</h3>
+    <ol>
+      {{ media_items }}
     </ol>
   {% endif %}
   
