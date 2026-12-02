@@ -3,7 +3,6 @@ const savedTheme = localStorage.getItem("theme") || "light";
 
 icon.classList.toggle("fa-moon", savedTheme === "light");
 icon.classList.toggle("fa-sun", savedTheme === "dark");
-document.documentElement.setAttribute("data-bs-theme", savedTheme);
 
 document.getElementById("darkModeToggle").addEventListener("click", function () {
         const currentTheme = document.documentElement.getAttribute("data-bs-theme");
