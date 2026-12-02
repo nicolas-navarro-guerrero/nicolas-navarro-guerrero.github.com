@@ -2,6 +2,8 @@
 {% assign latest = include.latest | default: -1 %}
 {% assign page = include.page %}
 {% assign featured = include.relatedpapers %}
+{% assign heading_level = include.heading_level | default: 4 %}
+{% assign subheading_level = heading_level | plus: 1 %}
 
 
 
@@ -171,11 +173,11 @@
           </div>
 
           <div class="card-body d-flex flex-column flex-grow-1">
-            <h5 class="card-title">
+            <h{{ heading_level }} class="card-title h5">
               <a href="{{ item.slug }}"><strong>{{ item.title }}</strong></a>
-            </h5>
+            </h{{ heading_level }}>
             {% if item.subtitle != null %}
-              <h6 class="card-subtitle mb-2 text-muted">{{ item.subtitle }}</h6>
+              <h{{ subheading_level }} class="card-subtitle mb-2 text-muted h6">{{ item.subtitle }}</h{{ subheading_level }}>
             {% endif %}
             <p class="card-text">{{ item.date | date_to_string }} &#187; {{ item.enddate | date_to_string }}</p>
           </div>
