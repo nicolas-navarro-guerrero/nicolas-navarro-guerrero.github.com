@@ -60,7 +60,7 @@ defaults:
       type: "pages"
     values:
       layout: "fullwidth"
-      author: "Nicolas Navarro-Guerrero"
+      author: "Nicolás Navarro-Guerrero"
 
   - scope:
       type: "images"
@@ -73,7 +73,7 @@ defaults:
       type: "posts"
     values:
       layout: "posts"
-      author: "Nicolas Navarro-Guerrero"
+      author: "Nicolás Navarro-Guerrero"
       image_base: "/assets/img/posts/media/"
       thumbnail_base: "/assets/img/posts/thumbnails/"
 
