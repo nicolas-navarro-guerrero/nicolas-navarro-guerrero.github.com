@@ -3,8 +3,6 @@
 {% assign page = include.page %}
 {% assign featured = include.relatedpapers %}
 
-{% assign image_folder = "assets/img" | append: page.slug %}
-{% assign images = site.static_files | where_exp: "file", "file.path contains image_folder" %}
 
 
 
@@ -140,10 +138,7 @@
   </div>
 </div>
 {% elsif section contains 'carousel' %}
-  {% if images.size > 0 %}
-   <h3 class="pt-5">Gallery</h3>
-  {% endif %}
-  {% include carousel.html path=page.mediapath %}
+  {% include carousel.html path=page.mediapath title="Gallery" %}
 
 
 

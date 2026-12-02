@@ -1,13 +1,17 @@
-{% assign path = include.path %}
+{% assign path = include.path | default: "" | strip %}
 {% assign type = include.type | default:"" %}
+{% assign path_first = path | slice: 0, 1 %}
+{% if path_first == "/" %}
+  {% assign path = path | remove_first: "/" %}
+{% endif %}
 {% if path != "" %}
-  {% if path | slice:0 == "/" %}
-    {% assign path = path | remove_first: "/" %}
-  {% endif %}
-  {% assign image_folder = {{site.defaults[1].values.path}} | append: type | append: path %}
+  {% assign image_folder = "/assets/img/" | append: type | append: path %}
   {% assign images = site.static_files | where_exp: "file", "file.path contains image_folder" %}
 
   {% if images.size > 0 %}
+    {% if include.title %}
+      <h3 class="pt-5">{{ include.title }}</h3>
+    {% endif %}
     <div class="container-fluid p-0">
       <div class="w-100 p-2 bg-white rounded position-relative overflow-hidden"
           style="height: 500px;">
