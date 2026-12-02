@@ -52,7 +52,7 @@
               <img  
                 src="{% if post.thumbnail != null %}{{ post.thumbnail_base }}{{ post.thumbnail }}{% else %}/assets/placeholders.svg{% endif %}" 
                 onerror="this.src='/assets/placeholders.svg';" 
-                style="{% if post.thumbnail != null %}border-radius: 3px; padding: 10px; background-color: #ffffffef;{% endif %} max-height: 200px; max-width: 100%; height: auto; width: auto; border: none;">
+                style="{% if post.thumbnail != null %}border-radius: 3px; padding: 10px; background-color: #ffffffef;{% endif %} max-height: 200px; max-width: 100%; height: auto; width: auto; border: none;" alt="">
             </div>
             <div class="col-md-9">
               {% include news-icon.html post=post %}
