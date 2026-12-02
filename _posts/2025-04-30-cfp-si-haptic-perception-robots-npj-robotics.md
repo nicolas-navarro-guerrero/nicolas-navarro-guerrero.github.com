@@ -18,19 +18,19 @@ For more information on the Special Issue, <a target="_blank" href="https://www.
 
 <h3>Guest Editors</h3>
 <address>
-<strong>Hyosang Lee</strong> <a target="_blank" href="https://research.tue.nl/en/persons/hyosang-lee"><i class="fas fa-link"></i></a><br>
+<strong>Hyosang Lee</strong> <a target="_blank" href="https://research.tue.nl/en/persons/hyosang-lee" aria-label="Hyosang Lee website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Eindhoven University of Technology, The Netherlands<br>
 <a href="mailto:h.lee1@tue.nl">h.lee1@tue.nl</a><br>
 </address>
 
 <address>
-<strong>Nicolás Navarro-Guerrero</strong> <a target="_blank" href="https://nicolas-navarro-guerrero.github.io/"><i class="fas fa-link"></i></a><br>
+<strong>Nicolás Navarro-Guerrero</strong> <a target="_blank" href="https://nicolas-navarro-guerrero.github.io/" aria-label="Nicolás Navarro-Guerrero website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 L3S Research Center at the Leibniz Universität Hannover, Germany<br>
 <a href="mailto:nicolas.navarro@l3s.de">nicolas.navarro@l3s.de</a><br>
 </address>
 
 <address>
-<strong>Tim Horeman</strong> <a target="_blank" href="https://www.tudelft.nl/en/staff/t.horeman/"><i class="fas fa-link"></i></a><br>
+<strong>Tim Horeman</strong> <a target="_blank" href="https://www.tudelft.nl/en/staff/t.horeman/" aria-label="Tim Horeman website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Technische Universiteit Delft (TU Delft), The Netherlands<br>
 <a href="mailto:T.Horeman@tudelft.nl">T.Horeman@tudelft.nl</a><br>
 </address>

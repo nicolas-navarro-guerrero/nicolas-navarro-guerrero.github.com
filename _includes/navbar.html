@@ -6,15 +6,15 @@
 
     <!--themetoggle button-->
     <div class="navbar-brand d-flex justify-content-center align-items-center me-auto" style="width: 40px; height: 40px; flex-shrink: 0;">
-      <button id="darkModeToggle" class="btn d-flex justify-content-center align-items-center" style="border: none; width: 40px; height: 40px;" type="button">
-        <i id="darkmode-icon" class="fa-solid" style="color: white; font-size: 20px;"></i>
+      <button id="darkModeToggle" class="btn d-flex justify-content-center align-items-center" style="border: none; width: 40px; height: 40px;" type="button" aria-label="Toggle dark mode">
+        <i id="darkmode-icon" class="fa-solid" aria-hidden="true" style="color: white; font-size: 20px;"></i>
       </button>
     </div>
 
     <!-- search bar-->
     <div class="dropdown position-relativ pe-1 ">
       <form id="navbar_site_search" action="/search" method="get">
-        <input id="navbar_search_box" name="query" type="text" class="form-control w-100" placeholder="Search..." />
+        <input id="navbar_search_box" name="query" type="text" class="form-control w-100" placeholder="Search..." aria-label="Search site" />
         <ul id="navbar_search_results" class="dropdown-menu w-100"></ul>
       </form>
     </div>

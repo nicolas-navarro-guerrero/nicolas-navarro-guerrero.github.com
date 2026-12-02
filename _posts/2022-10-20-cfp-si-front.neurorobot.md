@@ -22,19 +22,19 @@ For more information on the Special Issue, <a target="_blank" href="https://www.
 
 <h3>Guest Editors</h3>
 <address>
-<strong>Nicolás Navarro-Guerrero</strong> <a target="_blank" href="https://nicolas-navarro-guerrero.github.io/"><i class="fas fa-link"></i></a><br>
+<strong>Nicolás Navarro-Guerrero</strong> <a target="_blank" href="https://nicolas-navarro-guerrero.github.io/" aria-label="Nicolás Navarro-Guerrero website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Deutsches Forschungszentrum für Künstliche Intelligenz (DFKI) GmbH, Germany<br>
 <a href="mailto:nicolas.navarro@dfki.de">nicolas.navarro@dfki.de</a><br>
 </address>
 
 <address>
-<strong>Miguel A. Solis</strong> <a target="_blank" href="https://www.innovacionyrobotica.com/miguel.solis/"><i class="fas fa-link"></i></a><br>
+<strong>Miguel A. Solis</strong> <a target="_blank" href="https://www.innovacionyrobotica.com/miguel.solis/" aria-label="Miguel A. Solis website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Universidad Andrés Bello, Chile<br>
 <a href="mailto:miguel.solis@unab.cl">miguel.solis@unab.cl</a><br>
 </address>
 
 <address>
-<strong>Francisco Cruz</strong> <a target="_blank" href="https://www.franciscocruz.cl/"><i class="fas fa-link"></i></a><br>
+<strong>Francisco Cruz</strong> <a target="_blank" href="https://www.franciscocruz.cl/" aria-label="Francisco Cruz website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 University of New South Wales (UNSW) Sydney, Australia<br>
 <a href="mailto:f.cruz@unsw.edu.au">f.cruz@unsw.edu.au</a><br>
 </address>

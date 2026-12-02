@@ -65,19 +65,19 @@ Submissions must be in PDF following the standard IEEE conference style. Send yo
 
 <h3>Organizers</h3>
 <address>
-<strong>Nicolás Navarro-Guerrero</strong> <a target="_blank" href="https://nicolas-navarro-guerrero.github.io/"><i class="fas fa-link"></i></a><br>
+<strong>Nicolás Navarro-Guerrero</strong> <a target="_blank" href="https://nicolas-navarro-guerrero.github.io/" aria-label="Nicolás Navarro-Guerrero website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Aarhus University, Aarhus, Denmark<br>
 <a href="mailto:nng@eng.au.dk">nng@eng.au.dk</a><br>
 </address>
 
 <address>
-<strong>Robert Lowe</strong> <a target="_blank" href="https://www.researchgate.net/profile/Robert_Lowe3"><i class="fas fa-link"></i></a><br>
+<strong>Robert Lowe</strong> <a target="_blank" href="https://www.researchgate.net/profile/Robert_Lowe3" aria-label="Robert Lowe website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 University of Gothenburg, Gothenburg, Sweden<br>
 <a href="mailto:robert.lowe@ait.gu.se">robert.lowe@ait.gu.se</a><br>
 </address>
 
 <address>
-<strong>Chrystopher L. Nehaniv</strong> <a target="_blank" href="https://uwaterloo.ca/systems-design-engineering/profile/cnehaniv"><i class="fas fa-link"></i></a><br>
+<strong>Chrystopher L. Nehaniv</strong> <a target="_blank" href="https://uwaterloo.ca/systems-design-engineering/profile/cnehaniv" aria-label="Chrystopher L. Nehaniv website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 University of Waterloo, Canada<br>
 <a href="mailto:chrystopher.nehaniv@uwaterloo.ca">chrystopher.nehaniv@uwaterloo.ca</a><br>
 </address>

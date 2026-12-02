@@ -12,10 +12,12 @@
           <div class="d-flex align-items-center justify-content-center mb-4"
                style="width: 60px; height: 60px; border-radius: 10px; background-color: #ffffff; transition: all 0.3s ease;"
                onmouseover="this.style.transform='scale(1.1)'; this.querySelector('.hover-text').style.display='block';"
-               onmouseout="this.style.transform='scale(1)'; this.querySelector('.hover-text').style.display='none';">
+               onmouseout="this.style.transform='scale(1)'; this.querySelector('.hover-text').style.display='none';"
+               onfocusin="this.style.transform='scale(1.1)'; this.querySelector('.hover-text').style.display='block';"
+               onfocusout="this.style.transform='scale(1)'; this.querySelector('.hover-text').style.display='none';">
             
             {% if item.icon contains "<i class=" %}
-              <a href="{{ item.baseurl }}/{{ item.username }}" target="_blank" 
+              <a href="{{ item.baseurl }}/{{ item.username }}" target="_blank" aria-label="{{ item.name }}"
                  class="text-dark d-inline-block " style="font-size: {{ size }};">
                 {{ item.icon }}
               </a>

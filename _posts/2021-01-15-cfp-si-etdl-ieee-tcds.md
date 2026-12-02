@@ -49,25 +49,25 @@ Submissions must be done through the IEEE TCDS Manuscript center: <a href="https
 
 <h3>Guest Editors</h3>
 <address>
-<strong>María-José Escobar</strong> <a target="_blank" href="https://profesores.elo.utfsm.cl/~mjescobar/"><i class="fas fa-link"></i></a><br>
+<strong>María-José Escobar</strong> <a target="_blank" href="https://profesores.elo.utfsm.cl/~mjescobar/" aria-label="María-José Escobar website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Universidad Técnica Federico Santa María, Chile<br>
 <a href="mailto:mariajose.escobar@usm.cl">mariajose.escobar@usm.cl</a><br>
 </address>
 
 <address>
-<strong>Nicolás Navarro-Guerrero</strong> <a target="_blank" href="https://nicolas-navarro-guerrero.github.io/"><i class="fas fa-link"></i></a><br>
+<strong>Nicolás Navarro-Guerrero</strong> <a target="_blank" href="https://nicolas-navarro-guerrero.github.io/" aria-label="Nicolás Navarro-Guerrero website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Aarhus University, Aarhus, Denmark<br>
 <a href="mailto:nng@eng.au.dk">nng@eng.au.dk</a><br>
 </address>
 
 <address>
-<strong>Javier Ruiz-del-Solar </strong> <a target="_blank" href="https://scholar.google.com/citations?user=U0XHBs8AAAAJ"><i class="fas fa-link"></i></a><br>
+<strong>Javier Ruiz-del-Solar </strong> <a target="_blank" href="https://scholar.google.com/citations?user=U0XHBs8AAAAJ" aria-label="Javier Ruiz-del-Solar website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Universidad de Chile, Chile<br>
 <a href="mailto:jruizd@ing.uchile.cl">jruizd@ing.uchile.cl</a><br>
 </address>
 
 <address>
-<strong>Giulio Sandini</strong> <a target="_blank" href="https://www.iit.it/people/giulio-sandini"><i class="fas fa-link"></i></a><br>
+<strong>Giulio Sandini</strong> <a target="_blank" href="https://www.iit.it/people/giulio-sandini" aria-label="Giulio Sandini website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Italian Institute of Technology and University of Genoa, Italy <br>
 <a href="mailto:giulio.sandini@iit.it">giulio.sandini@iit.it</a><br>
 </address>

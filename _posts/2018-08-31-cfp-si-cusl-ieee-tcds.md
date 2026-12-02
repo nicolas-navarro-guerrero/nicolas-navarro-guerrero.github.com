@@ -52,25 +52,25 @@ Submissions must be done through the IEEE TCDS Manuscript center: <a target="_bl
 
 <h3>Guest Editors</h3>
 <address>
-<strong>Nicolás Navarro-Guerrero</strong> <a target="_blank" href="https://nicolas-navarro-guerrero.github.io/"><i class="fas fa-link"></i></a><br>
+<strong>Nicolás Navarro-Guerrero</strong> <a target="_blank" href="https://nicolas-navarro-guerrero.github.io/" aria-label="Nicolás Navarro-Guerrero website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Aarhus University, Aarhus, Denmark<br>
 <a href="mailto:nng@eng.au.dk">nng@eng.au.dk</a><br>
 </address>
 
 <address>
-<strong>Sao Mai Nguyen</strong> <a target="_blank" href="http://nguyensmai.free.fr/"><i class="fas fa-link"></i></a><br>
+<strong>Sao Mai Nguyen</strong> <a target="_blank" href="http://nguyensmai.free.fr/" aria-label="Sao Mai Nguyen website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 IMT Atlantique, France<br>
 <a href="mailto:nguyensmai@gmail.com">nguyensmai@gmail.com</a><br>
 </address>
 
 <address>
-<strong>Erhan Öztop</strong> <a target="_blank" href="https://robotics.ozyegin.edu.tr/members/erhan-oztop/"><i class="fas fa-link"></i></a><br>
+<strong>Erhan Öztop</strong> <a target="_blank" href="https://robotics.ozyegin.edu.tr/members/erhan-oztop/" aria-label="Erhan Öztop website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Özyeğin University, Turkey<br>
 <a href="mailto:erhan.oztop@ozyegin.edu.tr">erhan.oztop@ozyegin.edu.tr</a><br>
 </address>
 
 <address>
-<strong>Junpei Zhong</strong> <a target="_blank" href="http://junpei.eu/"><i class="fas fa-link"></i></a><br>
+<strong>Junpei Zhong</strong> <a target="_blank" href="http://junpei.eu/" aria-label="Junpei Zhong website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 National Institute of Advanced Industrial Science and Technology (AIST), Japan<br>
 <a href="mailto:joni.zhong@aist.go.jp">joni.zhong@aist.go.jp</a><br>
 </address>
