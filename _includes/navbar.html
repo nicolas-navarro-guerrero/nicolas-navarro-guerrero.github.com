@@ -31,10 +31,10 @@
                   {% else %}
                     class="nav-item dropdown">
                   {% endif %}
-                <a class="nav-link dropdown-toggle" href="#" id="{{ item.id }}" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="color: white;">
+                <a class="nav-link dropdown-toggle" href="#" id="nav-{{ item.id }}" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="color: white;">
               {{ item.name }}
               </a>
-              <div class="dropdown-menu dropdown-menu-end" aria-labelledby="{{ item.id }}">
+              <div class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-{{ item.id }}">
                 {% for submenu in item.submenuitems %}
                   <a {% if page.url contains submenu.slug %}
                       class="dropdown-item active"
