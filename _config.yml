@@ -77,3 +77,7 @@ defaults:
       image_base: "/assets/img/posts/media/"
       thumbnail_base: "/assets/img/posts/thumbnails/"
 
+  - scope:
+      path: "**/*.pdf" # logo files etc. are not pages to index
+    values:
+      sitemap: false

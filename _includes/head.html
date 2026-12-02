@@ -9,7 +9,33 @@
 <title>{% if page.title %}{{ page.title }}{% if page.subtitle %}: {{ page.subtitle }}{% endif %} » {% endif %}{{ site.title }}</title>
 
 <meta name="author" content="{{ page.author }}">
-<meta name="description" content="{{ site.description }} This page includes content related to {% for tag in page.tags %}{{ tag }}, {% endfor %} gitlab, github, code, scholar, google scholar, googlescholar, robot, robotics, research, publications, projects, datasets, teaching, courses, thesis, media, videos, outreach, about, contact.">
+{%- if page.description and page.description != "" -%}
+  {%- assign meta_description = page.description -%}
+{%- elsif page.collection == "posts" and page.excerpt -%}
+  {%- assign meta_description = page.excerpt | strip_html | normalize_whitespace | truncate: 160 -%}
+{%- else -%}
+  {%- assign meta_description = site.description | strip_html | normalize_whitespace | truncate: 160 -%}
+{%- endif -%}
+{%- assign meta_url = page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url -%}
+{%- assign meta_image = site.photo -%}
+{%- if page.collection == "posts" and page.thumbnail and page.thumbnail != "" -%}
+  {%- assign meta_image = page.thumbnail_base | append: page.thumbnail -%}
+{%- elsif page.tags contains "project" and page.thumbnail and page.thumbnail != "" -%}
+  {%- assign meta_image = page.slug | append: page.thumbnail -%}
+{%- endif -%}
+{%- if meta_image contains ".svg" -%}
+  {%- assign meta_image = site.photo -%}
+{%- endif %}
+<meta name="description" content="{{ meta_description | strip_html | normalize_whitespace | escape }}">
+
+<!-- Open Graph / social previews -->
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ meta_description | strip_html | normalize_whitespace | escape }}">
+<meta property="og:url" content="{{ meta_url }}">
+<meta property="og:type" content="{% if page.collection == 'posts' %}article{% else %}website{% endif %}">
+<meta property="og:image" content="{{ meta_image | prepend: site.baseurl | prepend: site.url }}">
+<meta name="twitter:card" content="summary">
 
 <link rel="shortcut icon" href="{{ "/assets/favicon.png" | prepend: site.baseurl }}" type="image/png">
 
