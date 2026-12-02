@@ -3,7 +3,7 @@ title: "Program Committee: International Scientific and Practical Conference on 
 subtitle: ""
 
 thumbnail: "2026-10-AISTDS.png"
-mediapath: "2026-10-AISTDS"
+mediapath: ""
 
 tags: [program committee, committee, conference, organization]
 categories: [news]
