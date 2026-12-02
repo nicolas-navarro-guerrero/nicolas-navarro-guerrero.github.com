@@ -74,20 +74,20 @@
 
 <!--LINKS-->
 
-{% if handle.citation.DOI != null%}
+{% if handle.citation.DOI != null and handle.citation.DOI != "" %}
   <a href="https://doi.org/{{ handle.citation.DOI }}" target="_blank">DOI</a>, 
 {%endif%}
-{% if handle.file != null%}
+{% if handle.file != null and handle.file != "" %}
 <a href="{{ handle.file }}" target="_blank">PDF</a>, 
 {%endif%}
-{% if handle.citation.URL != null %}
+{% if handle.citation.URL != null and handle.citation.URL != "" %}
 <a href="{{ handle.citation.URL }}" target="_blank">URL</a>,   
 {%endif%}
 
 
 
 <!--BIBKEY-->
-{% if handle.bibtex != null%}
+{% if handle.bibtex != null and handle.bibtex != "" %}
   <a href ="{{ handle.bibtex }}" >bib file</a>.
 {% endif %}
 {% if handle.citation.bibtex != null%}
@@ -97,10 +97,10 @@
   
 
 <!--SUPPLEMENTARY-SLIDES-->
-{% if handle.supplementary != null%}
+{% if handle.supplementary != null and handle.supplementary != "" %}
   <a class="ms-1" href="{{ handle.supplementary }}">Supplementary material</a>
 {% endif %}
-{% if handle.slides != null %}
+{% if handle.slides != null and handle.slides != "" %}
   <a href="{{ handle.slides }}"> slides</a>
 {% endif %}
 
