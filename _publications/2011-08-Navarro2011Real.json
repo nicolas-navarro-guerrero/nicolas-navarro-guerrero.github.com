@@ -27,7 +27,7 @@ citation: {
     "event": "Towards Autonomous Robotic Systems",
     "event-place": "Sheffield, UK",
     "abstract": "In this paper we investigate and develop a real-world reinforcement learning approach to autonomously recharge a humanoid Nao robot [1]. Using a supervised reinforcement learning approach, combined with a Gaussian distributed states activation, we are able to teach the robot to navigate towards a docking station, and thus extend the duration of autonomy of the Nao by recharging. The control concept is based on visual information provided by naomarks and six basic actions. It was developed and tested using a real Nao robot within a home environment scenario. No simulation was involved. This approach promises to be a robust way of implementing real-world reinforcement learning, has only few model assumptions and offers faster learning than conventional Q-learning or SARSA.",
-    "URL": "http://link.springer.com/chapter/10.1007/978-3-642-23232-9_21",
+    "URL": "https://link.springer.com/chapter/10.1007/978-3-642-23232-9_21",
     "DOI": "10.1007/978-3-642-23232-9_21",
     "ISBN": "978-3-642-23231-2, 978-3-642-23232-9",
     "bibtex": "Navarro2011Real",

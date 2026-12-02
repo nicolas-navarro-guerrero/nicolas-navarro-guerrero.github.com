@@ -35,6 +35,6 @@
 
 - name: Frontiers
   username: 
-  baseurl: http://community.frontiersin.org/people/NicolasNavarro-Guerrero/61834
+  baseurl: https://community.frontiersin.org/people/NicolasNavarro-Guerrero/61834
   url: https://www.frontiersin.org/people/NicolasNavarro-Guerrero/61834/profile
   icon: /assets/networking/frontiers.ico

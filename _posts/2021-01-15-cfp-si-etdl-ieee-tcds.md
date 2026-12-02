@@ -49,7 +49,7 @@ Submissions must be done through the IEEE TCDS Manuscript center: <a href="https
 
 <h3>Guest Editors</h3>
 <address>
-<strong>María-José Escobar</strong> <a target="_blank" href="http://profesores.elo.utfsm.cl/~mjescobar/"><i class="fas fa-link"></i></a><br>
+<strong>María-José Escobar</strong> <a target="_blank" href="https://profesores.elo.utfsm.cl/~mjescobar/"><i class="fas fa-link"></i></a><br>
 Universidad Técnica Federico Santa María, Chile<br>
 <a href="mailto:mariajose.escobar@usm.cl">mariajose.escobar@usm.cl</a><br>
 </address>

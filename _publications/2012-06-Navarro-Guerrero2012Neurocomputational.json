@@ -25,7 +25,7 @@ citation: {
     "event": "International Joint Conference on Neural Networks (IJCNN)",
     "event-place": "Brisbane, QLD, Australia",
     "abstract": "In this work, we present a neurocomputational model for auditory-cue fear acquisition. Computational fear conditioning has experienced a growing interest over the last few years, on the one hand, because it is a robust and quick learning paradigm that can contribute to the development of more versatile robots, and on the other hand, because it can help in the understanding of fear conditioning and dysfunctions in animals. Fear learning involves sensory and motor aspects [1] and it is essential for adaptive self-protective systems. We argue that a deeper study of the mechanisms underlying fear circuits in the brain will contribute not only to the development of safer robots but eventually also to a better conceptual understanding of neural fear processing in general. Towards the development of a robotic adaptive self-protective system, we have designed a neural model of fear conditioning based on LeDoux's dual-route hypothesis of fear [2] and also dopamine modulated Pavlovian conditioning [3]. Our hybrid approach is capable of learning the temporal relationship between auditory sensory cues and an aversive or appetitive stimulus. The model was tested as a neural network simulation but it was designed to be used with minor modifications on a robotic platform.",
-    "URL": "http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6252392",
+    "URL": "https://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6252392",
     "DOI": "10.1109/IJCNN.2012.6252392",
     "ISBN": "978-1-4673-1489-3",
     "bibtex": "Navarro-Guerrero2012Neurocomputational",

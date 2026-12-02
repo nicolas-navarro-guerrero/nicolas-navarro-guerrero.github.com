@@ -80,19 +80,19 @@
       affiliation: Universidad Técnica Federico Santa María, Chile
       from: 2005-03-01
       until: 2009-12-31
-      link: http://profesores.elo.utfsm.cl/~tarredondo/irma.html
+      link: https://profesores.elo.utfsm.cl/~tarredondo/irma.html
 
     - name: Student Internship
       affiliation: Viña San Pedro S.A., Maintenance Department, Chile
       from: 2003-12-01
       until: 2004-02-29
-      link: http://www.sanpedro.cl/en/
+      link: https://www.sanpedro.cl/en/
 
     - name: Teaching Assistant
       affiliation: Universidad Técnica Federico Santa María, Chile
       from: 2002-07-01
       until: 2003-12-31
-      link: http://www.utfsm.cl/en/
+      link: https://www.utfsm.cl/en/
 
 - name: Education
   id: education
@@ -333,7 +333,7 @@
       affiliation: IEEE RAS Technical Committee on Cognitive Robotics
       from: 2016-06-01
       until: Present
-      link: http://www.ieee-ras.org/cognitive-robotics
+      link: https://www.ieee-ras.org/cognitive-robotics
 
     - name: Member
       affiliation: EUCognition – European Society for Cognitive Systems
@@ -425,7 +425,7 @@
       affiliation: IEEE Symposium on Domestic Robotics at the IEEE Symposium Series on Computational Intelligence (IEEE SSCI)
       from: 2019-12-06
       until: 2019-12-09
-      link: http://ssci2019.org/dr.html
+      link: https://ssci2019.org/dr.html
 
     - name: Organizing Committee
       affiliation: International Conference on Artificial Neural Networks (ICANN)

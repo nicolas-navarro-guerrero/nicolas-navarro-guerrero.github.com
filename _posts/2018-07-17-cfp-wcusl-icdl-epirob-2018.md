@@ -52,7 +52,7 @@ IMT Atlantique, France<br>
 </address>
 
 <address>
-<strong>Erhan Öztop</strong> <a target="_blank" href="http://robotics.ozyegin.edu.tr/members/erhan-oztop/"><i class="fas fa-link"></i></a><br>
+<strong>Erhan Öztop</strong> <a target="_blank" href="https://robotics.ozyegin.edu.tr/members/erhan-oztop/"><i class="fas fa-link"></i></a><br>
 Özyeğin University, Turkey<br>
 <a href="mailto:erhan.oztop@ozyegin.edu.tr">erhan.oztop@ozyegin.edu.tr</a><br>
 </address>
