@@ -2,9 +2,9 @@
 layout: null
 ---
 [
-  {% assign all_items = site.pages | concat: site.posts %}
+  {% assign titled_pages = site.pages | where_exp: "item", "item.title" %}
+  {% assign all_items = titled_pages | concat: site.posts | where_exp: "item", "item.search_exclude != true" %}
   {% for item in all_items %}
-    {% unless item.search_exclude %}
     {
       "title": {% if item.citation and item.citation.title %}{{ item.citation.title | jsonify }}{% else %}{{ item.title | jsonify }}{% endif %},
       "url": "{{ item.url | relative_url }}",
@@ -12,6 +12,5 @@ layout: null
       "categories": {{ item.categories | join: ' ' | jsonify }},
       "content": {{ item.content | strip_html | strip_newlines | normalize_whitespace | jsonify }}
     }{% unless forloop.last %},{% endunless %}
-    {% endunless %}
   {% endfor %}
 ]
