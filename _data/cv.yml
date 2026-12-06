@@ -136,7 +136,7 @@
       until: 2020-12-15
       link: https://ced.au.dk/en/courses/university-pedagogical-programme
 
-    - name: Two-Days Course in PhD Supervision
+    - name: Two-Day Course in PhD Supervision
       affiliation: Aarhus University, Denmark
       from: 
       until: 2019-05-01
@@ -164,7 +164,7 @@
       link: https://bss.au.dk/en/cognition-and-behavior-lab/
 
 
-- name: Awards, and Fellowships
+- name: Awards and Fellowships
   id: awards
   subitems: 
     - name: "NII Shonan Meeting: Next Generation Cognitive Robotics"
@@ -219,7 +219,7 @@
       until: Present
       link: https://www.nature.com/npjrobot/editors
 
-    - name: Guest Editorial Research Topic on Cognitive Inspired Aspects of Robot Learning
+    - name: Guest Editorial Research Topic on Cognitive-Inspired Aspects of Robot Learning
       affiliation: Frontiers in Neurorobotics
       from: 
       until: 2023-08-24
@@ -266,7 +266,7 @@
   id: evaluation
   subitems: 
     - name: Grant Reviewer
-      affiliation: Grant Reviewer for the Swiss National Science Foundation (SNSF)
+      affiliation: Swiss National Science Foundation (SNSF)
       from: 2025-03-01
       until: 
       link: 

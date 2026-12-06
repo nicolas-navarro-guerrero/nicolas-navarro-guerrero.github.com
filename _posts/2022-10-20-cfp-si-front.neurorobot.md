@@ -1,5 +1,5 @@
 ---
-title:  "Call for Papers: Special Issue on Cognitive Inspired Aspects of Robot Learning"
+title:  "Call for Papers: Special Issue on Cognitive-Inspired Aspects of Robot Learning"
 subtitle: "Frontiers in Neurorobotics"
 
 thumbnail: "frontiersNEURO.jpg"
@@ -14,7 +14,7 @@ This Research Topic focuses on the state-of-the-art in cognitive-inspired aspect
 
 The Latin American Summer School on Cognitive Robotics (LACORO) is an international event that aims at making cutting-edge knowledge on Artificial Intelligence for Robotics Applications accessible to everyone, especially in the Southern Hemisphere. Moreover, LACORO wishes to foster intercultural student collaboration within and outside the Americas.
 
-LACORO primarily targets later-year Engineering Students, MSc students, Ph.D. Students, Academics, and Professionals. Although LACORO will be organized in Latin America, LACORO is open to participants worldwide. We also look forward to building a sustainable community of students, academics, and professionals in Artificial Intelligence for Robotics, particularly Cognitive Inspired Aspects of AI. 
+LACORO primarily targets later-year Engineering Students, MSc students, Ph.D. Students, Academics, and Professionals. Although LACORO will be organized in Latin America, LACORO is open to participants worldwide. We also look forward to building a sustainable community of students, academics, and professionals in Artificial Intelligence for Robotics, particularly Cognitive-Inspired Aspects of AI. 
 
 For more information on the Special Issue, <a target="_blank" href="https://www.frontiersin.org/research-topics/42299/cognitive-inspired-aspects-of-robot-learning">click here.</a>
 

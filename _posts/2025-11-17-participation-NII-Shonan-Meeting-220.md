@@ -13,7 +13,7 @@ author: Nicolás Navarro-Guerrero
 
 Participant in the NII Shonan Meeting NO.220: “Next Generation Cognitive Robotics: Nurturing Embodied Intelligence for a Symbiotic Future with Humans and AI.” The NII Shonan Meetings follow the style of the Dagstuhl Seminars and are managed by the National Institute of Informatics (NII), Japan.
 
-The seminar will be held at the Shonan Village Center in Japan between the 17<sup>th</sup> to the 20<sup>th</sup> of November 2025. For more information on the workshop, <a href="https://shonan.nii.ac.jp/seminars/220/" target="_blank">click here.</a>
+The seminar will be held at the Shonan Village Center in Japan from the 17<sup>th</sup> to the 20<sup>th</sup> of November 2025. For more information on the workshop, <a href="https://shonan.nii.ac.jp/seminars/220/" target="_blank">click here.</a>
 
 <!--more-->
 The meeting is organized by:
