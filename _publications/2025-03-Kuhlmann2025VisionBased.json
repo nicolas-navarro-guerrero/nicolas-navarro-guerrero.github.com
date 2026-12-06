@@ -15,7 +15,7 @@ code:
 citation: {
 		"bibtex": "Kuhlmann2025VisionBased",
 		"type": "paper-conference",
-		"collection-title": "1st",
+		"edition": "1st",
 		"container-title": "German Robotics Conference (GRC)",
 		"event-place": "Nuremberg, Germany",
 		"event-title": "German Robotics Conference (GRC)",
