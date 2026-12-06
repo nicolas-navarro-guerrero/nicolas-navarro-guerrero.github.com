@@ -174,7 +174,7 @@
       link: https://shonan.nii.ac.jp/seminars/220/
 
     - name: "15<sup>th</sup> Brazilian-German Frontiers of Science and Technology Symposium (BRAGFOST)"
-      affiliation: "Nominated and funded by CAPES and the Alexander von Humboldt Foundation. The event is part of the Alexander von Humboldt Foundation Frontiers of Research Symposia  Sponsorship program."
+      affiliation: "Nominated and funded by CAPES and the Alexander von Humboldt Foundation. The event is part of the Alexander von Humboldt Foundation Frontiers of Research Symposia  Sponsorship programme."
       from: 2025-04-11
       until: 
       link: https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/frontiers-of-research-symposia
@@ -379,7 +379,7 @@
 - name: Conferences
   id: conferences
   subitems: 
-    - name: Program Committee
+    - name: Programme Committee
       affiliation: "International Scientific and Practical Conference “Applied Information Systems and Technologies in the Digital Society” (AISTDS)"
       from: 2026-10-01
       until: 2026-10-01
@@ -403,7 +403,7 @@
       until: 2022-09-15
       link: https://icdl2022.qmul.ac.uk/
 
-    - name: Program Committee
+    - name: Programme Committee
       affiliation: 4<sup>th</sup> International Symposium on Intelligent Computing Systems (ISICS)
       from: 2022-03-23
       until: 2022-03-25
@@ -415,13 +415,13 @@
       until: 2021-08-26
       link: https://icdl-2021.org/
 
-    - name: Program & Finance Chair
+    - name: Programme & Finance Chair
       affiliation: 10<sup>th</sup> IEEE International Conference on Development and Learning and on Epigenetic Robotics (ICDL-EpiRob)
       from: 2020-10-28
       until: 2020-10-30
       link: https://cdstc.gitlab.io/icdl-2020/
 
-    - name: Program Committee
+    - name: Programme Committee
       affiliation: IEEE Symposium on Domestic Robotics at the IEEE Symposium Series on Computational Intelligence (IEEE SSCI)
       from: 2019-12-06
       until: 2019-12-09
@@ -443,19 +443,19 @@
 - name: Workshops
   id: workshops
   subitems: 
-    - name: Program Co-Chair
+    - name: Programme Co-Chair
       affiliation: "1ª Edición Jornadas Chilenas de Robótica e IA"
       from: 2026-12-03
       until: 2026-12-04
       link: https://jornadas-robotica-ia.cl/
 
-    - name: Program Committee
+    - name: Programme Committee
       affiliation: "Workshop on Human-aligned Reinforcement Learning for Autonomous Agents and Robots at the IEEE International Conference on Robotics and Automation (ICRA)"
       from: 2024-05-13
       until: 
       link: https://harlworkshop.github.io/
 
-    - name: Program Committee
+    - name: Programme Committee
       affiliation: "2<sup>nd</sup> International Workshop on Sentiment Analysis and Emotion Recognition for Social Robots (SentiRobots) at the International Conference on Intelligent Environments (IE)"
       from: 2023-06-27
       until: 2023-06-30
@@ -467,25 +467,25 @@
       until: 2023-06-23
       link: https://2023.ijcnn.org/
 
-    - name: Program Committee
+    - name: Programme Committee
       affiliation: "Adaptive and Learning Agents (ALA) Workshop at the International Conference on Autonomous Agents and Multiagent Systems (AAMAS)"
       from: 2023-05-29
       until: 2023-05-30
       link: https://alaworkshop2023.github.io/
 
-    - name: Program Committee
+    - name: Programme Committee
       affiliation: "1<sup>st</sup> International Workshop on Sentiment Analysis and Emotion Recognition for Social Robots (SentiRobots) at the International Conference on Intelligent Environments (IE)"
       from: 2022-06-20
       until: 2022-06-23
       link: https://sentirobots.ucsp.edu.pe/2022/
 
-    - name: Program Committee
+    - name: Programme Committee
       affiliation: "1<sup>st</sup> International Workshop on Ubicomp Environments and Proxemic Applications (UbicProxemics) at the International Conference on Intelligent Environments (IE)"
       from: 2022-06-20
       until: 2022-06-22
       link: https://ubicproxemics.ucsp.edu.pe/2022/
 
-    - name: Program Committee
+    - name: Programme Committee
       affiliation: "Adaptive and Learning Agents (ALA) Workshop at the International Conference on Autonomous Agents and Multiagent Systems (AAMAS)"
       from: 2022-05-09
       until: 2022-05-10
@@ -521,7 +521,7 @@
       until: 
       link: https://www.atumidt.dk/
 
-    - name: Program Committee
+    - name: Programme Committee
       affiliation: Workshop on Intelligent Assistive Computing at IEEE WCCI
       from: 2018-07-11
       until: 
