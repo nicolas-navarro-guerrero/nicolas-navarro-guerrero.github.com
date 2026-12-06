@@ -1,5 +1,5 @@
 const icon = document.getElementById("darkmode-icon");
-const savedTheme = localStorage.getItem("theme") || "light";
+const savedTheme = localStorage.getItem("theme") || "dark";
 
 icon.classList.toggle("fa-moon", savedTheme === "light");
 icon.classList.toggle("fa-sun", savedTheme === "dark");
