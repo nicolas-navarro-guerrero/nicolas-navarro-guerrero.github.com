@@ -40,7 +40,7 @@
     - name: alphaXiv
       username: "@nicolas-navarro-guerrero"
       baseurl: https://www.alphaxiv.org
-      icon: https://avatars.githubusercontent.com/u/153782766
+      icon: /assets/img/logos/alphaxiv.png
 
 - name: extras
   subitems:
