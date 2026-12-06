@@ -81,3 +81,9 @@ defaults:
       path: "**/*.pdf" # logo files etc. are not pages to index
     values:
       sitemap: false
+
+# Project notes and agent instructions are not part of the website.
+exclude:
+  - CLAUDE.md
+  - README.md
+  - docs
