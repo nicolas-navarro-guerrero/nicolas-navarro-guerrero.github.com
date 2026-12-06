@@ -10,7 +10,7 @@
         {% if name contains account or account == 'all' %}
         <div class="col-6 col-md-3 d-flex align-items-center justify-content-center">
           <div class="d-flex align-items-center justify-content-center mb-4"
-               style="width: 60px; height: 60px; border-radius: 10px; background-color: #ffffff; transition: all 0.3s ease;"
+               style="width: 60px; height: 60px; border-radius: 10px; background-color: #dee2e6; transition: all 0.3s ease;"
                onmouseover="this.style.transform='scale(1.1)'; this.querySelector('.hover-text').style.display='block';"
                onmouseout="this.style.transform='scale(1)'; this.querySelector('.hover-text').style.display='none';"
                onfocusin="this.style.transform='scale(1.1)'; this.querySelector('.hover-text').style.display='block';"
@@ -18,7 +18,7 @@
             
             {% if item.icon contains "<i class=" %}
               <a href="{{ item.baseurl }}/{{ item.username }}" target="_blank" aria-label="{{ item.name }}"
-                 class="text-dark d-inline-block " style="font-size: {{ size }};">
+                 class="text-dark d-flex align-items-center justify-content-center w-100 h-100" style="font-size: {{ size }}; line-height: 1;">
                 {{ item.icon }}
               </a>
             {% else %}
