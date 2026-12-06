@@ -58,6 +58,17 @@
     border-radius: 3px;
     padding: 4px;
   }
+  /* Bootstrap keeps the outline-primary blue on dark backgrounds (contrast 3.4:1); use the lighter dark-theme blue. */
+  [data-bs-theme="dark"] .btn-outline-primary {
+    --bs-btn-color: #6ea8fe;
+    --bs-btn-border-color: #6ea8fe;
+    --bs-btn-hover-color: #000;
+    --bs-btn-hover-bg: #6ea8fe;
+    --bs-btn-hover-border-color: #6ea8fe;
+    --bs-btn-active-color: #000;
+    --bs-btn-active-bg: #6ea8fe;
+    --bs-btn-active-border-color: #6ea8fe;
+  }
   body {
     padding-top: 80px;
     max-width: 960px;
