@@ -50,7 +50,7 @@
 {% elsif section contains 'metadata' %}
 
 {% if page.thumbnail != null %}
-<div class="w-100 mb-4" style="background-color: #ffffffe9; border-radius: 5px 5px 0 0;">
+<div class="w-100 mb-4" style="background-color: var(--thumb-bg); border-radius: 5px 5px 0 0;">
     <img class="img-fluid" src="{{page.thumbnail}}" alt="{{ page.title }} logo">
 </div>
 {% endif %}
@@ -168,7 +168,7 @@
               <img src="{% if item.thumbnail != null %}{{item.slug}}{{ item.thumbnail }}{% else %}/assets/placeholders.svg{% endif %}" 
                   class="card-img-top  p-2 " 
                   alt="Project Thumbnail" 
-                  style="max-height:270px; object-fit: scale-down; border-radius: 5px; background-color: #ffffffe9;">
+                  style="max-height:270px; object-fit: scale-down; border-radius: 5px; background-color: var(--thumb-bg);">
             </a>
           </div>
 

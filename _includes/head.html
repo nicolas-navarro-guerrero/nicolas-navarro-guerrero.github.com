@@ -49,6 +49,15 @@
 <!-- Font Awesome Free: self-hosted subset, rebuilt with _tools/build_fontawesome_subset.py -->
 <link rel="stylesheet" href="{{ "/assets/fontawesome/fontawesome.css" | prepend: site.baseurl }}">
 <style>
+  /* One background for logos and thumbnails, readable for images with transparency in both themes. */
+  :root {
+    --thumb-bg: #dee2e6;
+  }
+  .thumb-bg {
+    background-color: var(--thumb-bg);
+    border-radius: 3px;
+    padding: 4px;
+  }
   body {
     padding-top: 80px;
     max-width: 960px;
