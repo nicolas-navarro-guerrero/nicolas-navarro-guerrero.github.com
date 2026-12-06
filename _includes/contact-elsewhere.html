@@ -1,4 +1,5 @@
 {% assign size = '60px' %}
+{% assign icon_size = '36px' %}
 {% assign handle = include.category | downcase | default: 'all' %}
 {% assign account = include.account | downcase | default: 'all' %}
 
@@ -18,7 +19,7 @@
             
             {% if item.icon contains "<i class=" %}
               <a href="{{ item.baseurl }}/{{ item.username }}" target="_blank" aria-label="{{ item.name }}"
-                 class="text-dark d-flex align-items-center justify-content-center w-100 h-100" style="font-size: {{ size }}; line-height: 1;">
+                 class="text-dark text-decoration-none d-flex align-items-center justify-content-center w-100 h-100" style="font-size: {{ icon_size }}; line-height: 1;">
                 {{ item.icon }}
               </a>
             {% else %}
