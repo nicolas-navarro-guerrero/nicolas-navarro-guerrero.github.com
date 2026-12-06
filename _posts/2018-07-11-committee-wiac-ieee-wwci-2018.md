@@ -1,6 +1,6 @@
 ---
 title:  "Program Committee: Workshop on Intelligent Assistive Computing"
-subtitle: "Bi-Annual IEEE World Congress on Computational Intelligence (IEEE WCCI)"
+subtitle: "Biennial IEEE World Congress on Computational Intelligence (IEEE WCCI)"
 
 thumbnail: "2018-07-11-IEEERIO2018.jpg"
 mediapath: ""

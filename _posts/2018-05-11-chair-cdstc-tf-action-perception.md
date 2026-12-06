@@ -10,7 +10,7 @@ categories: [news]
 
 author: Nicolás Navarro-Guerrero
 ---
-Together with <a href="http://nguyensmai.free.fr/" target="_blank">Sao Mai Nguyen</a>, I am chairing the Task Force Action and Perception of the IEEE Technical Committee on Cognitive and Developmental Systems (CDSTC).
+Together with <a href="http://nguyensmai.free.fr/" target="_blank">Sao Mai Nguyen</a>, I chaired the Task Force Action and Perception of the IEEE Technical Committee on Cognitive and Developmental Systems (CDSTC).
 
 For more information on the Task Force activities, <a href="https://cdstc.gitlab.io/task-force-on-action-and-perception" target="_blank">please visit this webpage.</a>
 

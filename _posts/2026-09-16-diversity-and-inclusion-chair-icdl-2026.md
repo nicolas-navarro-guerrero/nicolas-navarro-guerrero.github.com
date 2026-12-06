@@ -10,7 +10,7 @@ categories: [news]
 
 author: Nicolás Navarro-Guerrero
 ---
-Diversity and Inclusion Co-Chair at the <a target="_blank" href="https://attend.ieee.org/icdl-2026/committee/">IEEE International Conference on Development and Learning (ICDL 2026)</a>, which will be held in Kyoto, Japan, between September 15<sup>th</sup> and 18<sup>th</sup>, 2026.
+Diversity and Inclusion Co-Chair at the <a target="_blank" href="https://attend.ieee.org/icdl-2026/committee/">IEEE International Conference on Development and Learning (ICDL 2026)</a>, which was held in Kyoto, Japan, between September 15<sup>th</sup> and 18<sup>th</sup>, 2026.
 
 <!--more-->
 
