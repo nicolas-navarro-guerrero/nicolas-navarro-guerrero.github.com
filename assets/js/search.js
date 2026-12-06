@@ -1,29 +1,46 @@
 var idx, data;
+var searchIndexRequested = false;
 
-fetch('/search_data.json')
-  .then(res => res.json())
-  .then(json => {
-    data = json;
-    idx = lunr(function () {
-      this.ref('url');
-      this.field('title', { boost: 10 });
-      this.field('tags');
-      this.field('categories');
-      this.field('content');
+// Load lunr and the search index only when needed (first focus of the search
+// box, or the search page), so every other page visit skips ~230 KB.
+function loadSearchIndex() {
+  if (searchIndexRequested) {
+    return;
+  }
+  searchIndexRequested = true;
 
-      this.pipeline.remove(lunr.stemmer);
+  const script = document.createElement('script');
+  script.src = '/assets/js/lunr.min.js';
+  script.onload = () => {
+    fetch('/search_data.json')
+      .then(res => res.json())
+      .then(json => {
+        data = json;
+        idx = lunr(function () {
+          this.ref('url');
+          this.field('title', { boost: 10 });
+          this.field('tags');
+          this.field('categories');
+          this.field('content');
 
-      data.forEach(function(doc) {
-        this.add(doc);
-      }, this);
-    });
-  });
+          this.pipeline.remove(lunr.stemmer);
+
+          data.forEach(function(doc) {
+            this.add(doc);
+          }, this);
+        });
+      });
+  };
+  document.head.appendChild(script);
+}
 
 const navbar_input = document.getElementById('navbar_search_box');
 const navbar_resultsContainer =
   document.getElementById('navbar_search_results');
 
 if (navbar_input && navbar_resultsContainer) {
+  navbar_input.addEventListener('focus', loadSearchIndex, { once: true });
+
   navbar_input.addEventListener('input', () => {
     const query = navbar_input.value.trim();
 
@@ -102,3 +119,8 @@ if (navbar_input && navbar_resultsContainer) {
   });
 }
 
+
+// The search page needs the index straight away.
+if (document.getElementById('search_box')) {
+  loadSearchIndex();
+}
