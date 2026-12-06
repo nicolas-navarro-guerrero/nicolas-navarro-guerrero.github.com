@@ -181,7 +181,7 @@ Icon HTML must come from trusted site data. URLs must be trusted/validated.
                     {% endif %}
                   {% endif %}
                   <div class="col-md-3 d-flex justify-content-center align-items-center">
-                    <img src="{{ pub_thumbnail | escape }}" alt="" data-fallback="{{ pub_placeholder | escape }}" onerror="this.onerror=null;this.src=this.dataset.fallback;" style="max-height:200px; max-width:100%; height:auto; width:auto; border:none;">
+                    <img src="{{ pub_thumbnail | escape }}" alt="" data-fallback="{{ pub_placeholder | escape }}" onerror="this.onerror=null;this.src=this.dataset.fallback;" style="max-height:200px; max-width:100%; height:auto; width:auto; border:none; background-color:#dee2e6; border-radius:3px; padding:4px;">
                   </div>
                 {% endunless %}
                 <div class="{% if pub_display == 'd-none' %}col-12{% else %}col-md-9{% endif %}">
