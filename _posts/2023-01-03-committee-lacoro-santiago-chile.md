@@ -1,17 +1,17 @@
 ---
-title: "Organizer: Latin American Summer School on Cognitive Robotics (LACORO 2023)"
+title: "Organiser: Latin American Summer School on Cognitive Robotics (LACORO 2023)"
 subtitle: 
 
 thumbnail: "2023-01-03-lacoro2023.png"
 mediapath: ""
 
-tags: [Committee, Summer School, organization]
+tags: [Committee, Summer School, organisation]
 categories: [news]
 
 author: Nicolás Navarro-Guerrero
 ---
 
-Organizer of the <a href="https://lacoro.gitlab.io/2023/" target="_blank">Latin American Summer School on Cognitive Robotics (LACORO 2023)</a> held in Santiago, Chile between the 3<sup>rd</sup> and the 6<sup>th</sup> of January 2023.
+Organiser of the <a href="https://lacoro.gitlab.io/2023/" target="_blank">Latin American Summer School on Cognitive Robotics (LACORO 2023)</a> held in Santiago, Chile between the 3<sup>rd</sup> and the 6<sup>th</sup> of January 2023.
 
 <!--more-->
 

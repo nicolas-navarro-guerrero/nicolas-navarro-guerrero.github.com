@@ -5,7 +5,7 @@ subtitle:
 thumbnail: "2022-09-IEEEICDL2022.png"
 mediapath: ""
 
-tags: [Bridge chair, committee, conference, organization]
+tags: [Bridge chair, committee, conference, organisation]
 categories: [news]
 
 author: Nicolás Navarro-Guerrero

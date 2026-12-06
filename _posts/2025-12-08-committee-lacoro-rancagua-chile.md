@@ -1,17 +1,17 @@
 ---
-title: "Co-organizer: Latin American Summer School on Cognitive Robotics (LACORO 2025)"
+title: "Co-organiser: Latin American Summer School on Cognitive Robotics (LACORO 2025)"
 subtitle: 
 
 thumbnail: "2025-12-lacoro2025.png"
 mediapath: "2025-12-13-LACORO"
 
-tags: [Committee, Summer School, organization]
+tags: [Committee, Summer School, organisation]
 categories: [news]
 
 author: Nicolás Navarro-Guerrero
 ---
 
-Co-organizer of the <a href="https://lacoro.gitlab.io/2025/" target="_blank">Latin American Summer School on Robotics (LACORO 2025)</a> held in Rancagua, Chile between the 9<sup>th</sup> and the 13<sup>th</sup> of December 2025.
+Co-organiser of the <a href="https://lacoro.gitlab.io/2025/" target="_blank">Latin American Summer School on Robotics (LACORO 2025)</a> held in Rancagua, Chile between the 9<sup>th</sup> and the 13<sup>th</sup> of December 2025.
 
 <!--more-->
 

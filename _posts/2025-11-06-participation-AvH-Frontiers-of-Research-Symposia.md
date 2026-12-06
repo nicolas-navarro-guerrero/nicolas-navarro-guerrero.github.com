@@ -16,7 +16,7 @@ Participant in the 15<sup>th</sup> Brazilian-German Frontiers of Science and Tec
 The Symposium was held at Mannheim, Germany from the 6<sup>th</sup> to the 9<sup>th</sup> of November 2025. For more information on the workshop, <a href="https://www.humboldt-foundation.de/en/connect/brazilian-german-frontiers-of-science-and-technology-symposium-2" target="_blank">click here.</a>
 
 <!--more-->
-The Alexander von Humboldt Foundation regularly convenes bi- and tri-national Frontiers of Research Symposia in cooperation with its partner organizations in Brazil, China, Japan, India, Israel, the United Kingdom, and the United States of America.
+The Alexander von Humboldt Foundation regularly convenes bi- and tri-national Frontiers of Research Symposia in cooperation with its partner organisations in Brazil, China, Japan, India, Israel, the United Kingdom, and the United States of America.
 
 The Frontiers of Research Symposia provide outstanding young researchers from Germany and partner countries with a platform for an international and interdisciplinary knowledge exchange. The participating researchers establish or strengthen connections with other future thought leaders, often pioneering innovative fields for collaboration. Participants question and expand the boundaries of their respective disciplines – for example, through cross-disciplinary discussions of current advancements, innovative research, and emerging opportunities. The German Federal Ministry of Research, Technology, and Space supports the Frontiers of Research program.
 

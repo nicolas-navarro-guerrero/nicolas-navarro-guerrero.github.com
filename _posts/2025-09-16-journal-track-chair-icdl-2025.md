@@ -5,7 +5,7 @@ subtitle:
 thumbnail: "2025-09-IEEICDL2025.png" 
 mediapath: "2025-09-ICDL-2025"
 
-tags: [Journal Track chair, committee, conference, organization]
+tags: [Journal Track chair, committee, conference, organisation]
 categories: [news]
 
 author: Nicolás Navarro-Guerrero

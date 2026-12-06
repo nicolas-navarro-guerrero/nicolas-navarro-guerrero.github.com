@@ -1,11 +1,11 @@
 ---
-title:  "Organizer and Speaker: AU Smart Manufacturing Day"
+title:  "Organiser and Speaker: AU Smart Manufacturing Day"
 subtitle: ""
 
 thumbnail: "2019-10-csm_Makerspace.jpg"
 mediapath: ""
 
-tags: [organization, speaker, workshop, outreach]
+tags: [organisation, speaker, workshop, outreach]
 categories: [news]
 
 author: Nicolás Navarro-Guerrero

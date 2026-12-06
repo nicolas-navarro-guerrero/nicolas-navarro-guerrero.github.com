@@ -5,7 +5,7 @@ subtitle: "Joint IEEE International Conference on Development and Learning and E
 thumbnail: "2018-07-17-IEEEICDL2018.png"
 mediapath: ""
 
-tags: [organization, call for papers, workshop, conference]
+tags: [organisation, call for papers, workshop, conference]
 categories: [news]
 
 author: Nicolás Navarro-Guerrero
@@ -38,7 +38,7 @@ In this workshop we discussed the developmental processes involved in the emerge
   </table>
 </div> <!-- table-responsive -->
 
-<h3>Organizers</h3>
+<h3>Organisers</h3>
 <address>
 <strong>Nicolás Navarro-Guerrero</strong> <a target="_blank" href="https://nicolas-navarro-guerrero.github.io/" aria-label="Nicolás Navarro-Guerrero website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Aarhus University, Aarhus, Denmark<br>

@@ -5,7 +5,7 @@ subtitle:
 thumbnail: "2026-09-ICDL2026.png" 
 mediapath: "2026-09-ICDL2026"
 
-tags: [Diversity and Inclusion chair, committee, conference, organization]
+tags: [Diversity and Inclusion chair, committee, conference, organisation]
 categories: [news]
 
 author: Nicolás Navarro-Guerrero

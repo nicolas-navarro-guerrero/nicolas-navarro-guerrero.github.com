@@ -1,11 +1,11 @@
 ---
-title:  "Organizer: ICDL-EpiRob Workshop on Naturalistic Non-Verbal and Affective Human-Robot Interactions"
+title:  "Organiser: ICDL-EpiRob Workshop on Naturalistic Non-Verbal and Affective Human-Robot Interactions"
 subtitle: "Joint IEEE International Conference on Development and Learning and on Epigenetic Robotics (ICDL-EpiRob 2019)"
 
 thumbnail: "2019-08-icdl-epirob.png"
 mediapath: ""
 
-tags: [organization, call for papers, workshop]
+tags: [organisation, call for papers, workshop]
 categories: [news]
 
 author: Nicolás Navarro-Guerrero
@@ -63,7 +63,7 @@ Submissions must be in PDF following the standard IEEE conference style. Send yo
   </table>
 </div> <!-- table-responsive -->
 
-<h3>Organizers</h3>
+<h3>Organisers</h3>
 <address>
 <strong>Nicolás Navarro-Guerrero</strong> <a target="_blank" href="https://nicolas-navarro-guerrero.github.io/" aria-label="Nicolás Navarro-Guerrero website"><i class="fas fa-link" aria-hidden="true"></i></a><br>
 Aarhus University, Aarhus, Denmark<br>

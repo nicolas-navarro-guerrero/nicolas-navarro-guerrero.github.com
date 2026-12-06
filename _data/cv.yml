@@ -427,13 +427,13 @@
       until: 2019-12-09
       link: https://ssci2019.org/dr.html
 
-    - name: Organizing Committee
+    - name: Organising Committee
       affiliation: International Conference on Artificial Neural Networks (ICANN)
       from: 2014-07-15
       until: 2014-07-19
       link: https://e-nns.org/icanns/2014-2/
 
-    - name: Co-Organizer
+    - name: Co-Organiser
       affiliation: "Postgraduate Conference on Robotics and Development of Cognition (RobotDoC-PhD) at ICANN"
       from: 2012-09-10
       until: 2012-09-12
@@ -461,7 +461,7 @@
       until: 2023-06-30
       link: https://sentirobots.ucsp.edu.pe/2023/
 
-    - name: Co-Organizer
+    - name: Co-Organiser
       affiliation: "Special Session on Human-in-the-loop Algorithms and System Designs at the International Joint Conference on Neural Networks (IJCNN)"
       from: 2023-06-18
       until: 2023-06-23
@@ -491,7 +491,7 @@
       until: 2022-05-10
       link: https://ala2022.github.io/
 
-    - name: Co-Organizer
+    - name: Co-Organiser
       affiliation: AU Smart Manufacturing Day
       from: 2019-10-28
       until: 
@@ -503,19 +503,19 @@
       until: 
       link: https://icdl-epirob2019.org/
 
-    - name: Co-Organizer
+    - name: Co-Organiser
       affiliation: Workshop on Naturalistic Non-Verbal and Affective Human-Robot Interactions at ICDL-EpiRob
       from: 2019-08-19
       until: 
       link: https://nicolas-navarro-guerrero.gitlab.io/workshop-non-verbal-human-robot-interactions-icdl-epirob-2019/
 
-    - name: Co-Organizer
+    - name: Co-Organiser
       affiliation: Workshop on Continual Unsupervised Sensorimotor Learning at ICDL-EpiRob
       from: 2018-09-17
       until: 
       link: https://conferences.au.dk/icdl-epirob-2018-workshop/
 
-    - name: Organizer
+    - name: Organiser
       affiliation: Workshop on Next Generation Social Robots at the Akademiet for Talentfulde Unge | Midt – Sommercamp
       from: 2018-07-04
       until: 
@@ -527,13 +527,13 @@
       until: 
       link: http://www.wac2018.ecomp.poli.br/
 
-    - name: Co-organizer & Speaker
+    - name: Co-organiser & Speaker
       affiliation: "Workshop on Social Robotics at the Matchpoints seminar: The Welfare State: New Solutions to Old Problems?"
       from: 2018-05-26
       until: 
       link: https://matchpoints-archive.au.dk/workshops/social-robotics-saturday-26-may/
 
-    - name: Co-organizer & Speaker
+    - name: Co-organiser & Speaker
       affiliation: "Special Session: Training in Robotics for Development of Cognition (RobotDoC) at ICDL-EpiRob"
       from: 2013-08-18
       until: 

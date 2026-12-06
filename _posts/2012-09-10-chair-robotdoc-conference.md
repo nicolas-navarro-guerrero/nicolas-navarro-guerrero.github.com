@@ -1,10 +1,10 @@
 ---
-title:  "Co-Organization: Postgraduate Conference on Robotics and Development of Cognition"
+title:  "Co-Organisation: Postgraduate Conference on Robotics and Development of Cognition"
 subtitle: "International Conference on Artificial Neural Networks (ICANN)"
 thumbnail: "robotDoc.jpg"
 mediapath: ""
 
-tags: [Local Chair, call for papers, workshop, conference, organization]
+tags: [Local Chair, call for papers, workshop, conference, organisation]
 categories: [news]
 
 author: Nicolás Navarro-Guerrero

@@ -5,7 +5,7 @@ subtitle:
 thumbnail: "2020-10-IEEEICDL2020.jpg"
 mediapath: ""
 
-tags: [Program and Finance Co-Chair, committee, conference, organization]
+tags: [Program and Finance Co-Chair, committee, conference, organisation]
 categories: [news]
 
 author: Nicolás Navarro-Guerrero

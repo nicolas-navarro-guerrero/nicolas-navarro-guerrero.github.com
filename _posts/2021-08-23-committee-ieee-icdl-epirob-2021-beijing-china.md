@@ -5,7 +5,7 @@ subtitle:
 thumbnail: "2021-08-ICDL2021.png"
 mediapath: ""
 
-tags: [Publicity Co-Chair, committee, conference, organization]
+tags: [Publicity Co-Chair, committee, conference, organisation]
 categories: [news]
 
 author: Nicolás Navarro-Guerrero

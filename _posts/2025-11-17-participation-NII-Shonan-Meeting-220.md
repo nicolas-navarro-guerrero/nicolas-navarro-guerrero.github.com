@@ -16,13 +16,13 @@ Participant in the NII Shonan Meeting NO.220: “Next Generation Cognitive Robot
 The seminar was held at the Shonan Village Center in Japan from the 17<sup>th</sup> to the 20<sup>th</sup> of November 2025. For more information on the workshop, <a href="https://shonan.nii.ac.jp/seminars/220/" target="_blank">click here.</a>
 
 <!--more-->
-The meeting is organized by:
+The meeting is organised by:
 Tetsunari Inamura from Tamagawa University, 
 Tadahiro Taniguchi from Kyoto University, 
 Alessandra Sciutti from the Istituto Italiano di Tecnologia, and 
 Lorenzo Jamone from the University College London.
 
-NII Shonan Meeting is a series of informatics seminars managed by NII. It aims to promote informatics research internationally. Following the style of the well-known Dagstuhl Seminars, each meeting is organized by established researchers in their field. Attendance is by invitation only.
+NII Shonan Meeting is a series of informatics seminars managed by NII. It aims to promote informatics research internationally. Following the style of the well-known Dagstuhl Seminars, each meeting is organised by established researchers in their field. Attendance is by invitation only.
 
 The NII Shonan Meeting provides a venue for leading scientists and promising young researchers to exchange knowledge, discuss their research findings, and explore cutting-edge topics.
 

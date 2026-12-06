@@ -5,7 +5,7 @@ subtitle:
 thumbnail: "2026-12-jornadas-chilenas-robotica.png" 
 mediapath: ""
 
-tags: [Program co-chair, committee, conference, organization, comité, conferencia, organización]
+tags: [Program co-chair, committee, conference, organisation, comité, conferencia, organización]
 categories: [news]
 
 author: Nicolás Navarro-Guerrero
