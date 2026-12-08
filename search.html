@@ -4,6 +4,7 @@ slug: search
 
 title: Search
 sitemap: false
+search_exclude: true
 description: "Search the website of Nicolás Navarro-Guerrero."
 author: Nicolás Navarro-Guerrero
 ---
@@ -23,7 +24,13 @@ author: Nicolás Navarro-Guerrero
 
 
 <script>
-    const query = decodeURIComponent(window.location.search.slice(1));
+    let query = window.location.search.slice(1);
+    try {
+        query = decodeURIComponent(query);
+    } catch (error) {
+        // A lone % typed in the address bar: search for the text as it is.
+    }
+    query = query.trim();
     const input = document.getElementById("search_box");
     const resultsContainer = document.getElementById("search_results");
     const result_hits = document.getElementById("result_hits");
@@ -31,13 +38,22 @@ author: Nicolás Navarro-Guerrero
     input.value = query;
     resultsContainer.innerHTML = '';
 
+    function showMessage(text) {
+        resultsContainer.innerHTML = `<li class="list-group-item disabled">${text}</li>`;
+        resultsContainer.classList.add('show');
+    }
+
     function Search() {
-        if (typeof idx === "undefined" || typeof data === "undefined") {
-            setTimeout(Search, 50);
+        if (!query) {
             return;
         }
-        
-        const results = idx.search(`${query}*`);
+
+        let results = [];
+        try {
+            results = idx.search(`${query}*`);
+        } catch (error) {
+            console.warn('Unable to parse search query:', error);
+        }
         if (results.length>0) {
                     
             result_hits.classList.remove('d-none');
@@ -56,13 +72,18 @@ author: Nicolás Navarro-Guerrero
             });
             resultsContainer.classList.add('show');
         } else {
-            resultsContainer.innerHTML = '<li class="list-group-item disabled">No results found.</li>';
-            resultsContainer.classList.add('show');
+            showMessage('No results found.');
         }
     }
 
 
-    Search();
+    // search.js is deferred, so it has run by the time the DOM is ready.
+    document.addEventListener('DOMContentLoaded', () => {
+        loadSearchIndex().then(Search).catch(error => {
+            console.warn(error);
+            showMessage('Search is not available. Reload the page to try again.');
+        });
+    });
 
     input.addEventListener('keydown', function(e) {
     if (e.key === 'Enter') {

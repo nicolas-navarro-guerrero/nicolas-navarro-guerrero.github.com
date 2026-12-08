@@ -6,7 +6,7 @@ layout: null
   {% assign all_items = titled_pages | concat: site.posts | where_exp: "item", "item.search_exclude != true" %}
   {% for item in all_items %}
     {
-      "title": {% if item.citation and item.citation.title %}{{ item.citation.title | jsonify }}{% else %}{{ item.title | jsonify }}{% endif %},
+      "title": {% if item.citation and item.citation.title %}{{ item.citation.title | jsonify }}{% else %}{{ item.search_title | default: item.title | jsonify }}{% endif %},
       "url": "{{ item.url | relative_url }}",
       "tags": {{ item.tags | join: ' ' | jsonify }},
       "categories": {{ item.categories | join: ' ' | jsonify }},

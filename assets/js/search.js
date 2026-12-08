@@ -1,19 +1,24 @@
 var idx, data;
-var searchIndexRequested = false;
+var searchIndexPromise;
 
 // Load lunr and the search index only when needed (first focus of the search
 // box, or the search page), so every other page visit skips ~230 KB.
 function loadSearchIndex() {
-  if (searchIndexRequested) {
-    return;
-  }
-  searchIndexRequested = true;
-
-  const script = document.createElement('script');
-  script.src = '/assets/js/lunr.min.js';
-  script.onload = () => {
-    fetch('/search_data.json')
-      .then(res => res.json())
+  if (!searchIndexPromise) {
+    searchIndexPromise = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = '/assets/js/lunr.min.js';
+      script.onload = resolve;
+      script.onerror = () => reject(new Error('lunr.min.js did not load'));
+      document.head.appendChild(script);
+    })
+      .then(() => fetch('/search_data.json'))
+      .then(res => {
+        if (!res.ok) {
+          throw new Error(`search_data.json: HTTP ${res.status}`);
+        }
+        return res.json();
+      })
       .then(json => {
         data = json;
         idx = lunr(function () {
@@ -23,15 +28,21 @@ function loadSearchIndex() {
           this.field('categories');
           this.field('content');
 
+          // The index and the query must treat words the same way.
           this.pipeline.remove(lunr.stemmer);
+          this.searchPipeline.remove(lunr.stemmer);
 
           data.forEach(function(doc) {
             this.add(doc);
           }, this);
         });
+      })
+      .catch(error => {
+        searchIndexPromise = null; // allow a new attempt
+        throw error;
       });
-  };
-  document.head.appendChild(script);
+  }
+  return searchIndexPromise;
 }
 
 const navbar_input = document.getElementById('navbar_search_box');
@@ -39,7 +50,9 @@ const navbar_resultsContainer =
   document.getElementById('navbar_search_results');
 
 if (navbar_input && navbar_resultsContainer) {
-  navbar_input.addEventListener('focus', loadSearchIndex, { once: true });
+  navbar_input.addEventListener('focus', () => {
+    loadSearchIndex().catch(error => console.warn(error));
+  });
 
   navbar_input.addEventListener('input', () => {
     const query = navbar_input.value.trim();
@@ -83,7 +96,7 @@ if (navbar_input && navbar_resultsContainer) {
     } else {
       const item = document.createElement('li');
 
-      item.className = 'dropdown-item disabled';
+      item.className = 'dropdown-item-text text-body-secondary';
       item.textContent = 'No results found.';
 
       navbar_resultsContainer.appendChild(item);
@@ -119,8 +132,3 @@ if (navbar_input && navbar_resultsContainer) {
   });
 }
 
-
-// The search page needs the index straight away.
-if (document.getElementById('search_box')) {
-  loadSearchIndex();
-}
