@@ -4,6 +4,34 @@
 {% assign month = 2592000 %}
 {% assign year = 31104000 %}
 
+{% capture rows %}
+  {% for item in site.courses reversed %}
+    {% assign print = 'no' %}
+    {% capture tmp %}{{ item.date | date: '%s' }}{% endcapture %}
+    {% assign tmp = tmp | plus: year %} <!-- cast as number -->
+
+    {% if handle == "recent" and tmp >= nowunix %}
+      {% assign print = 'yes' %}
+    {% elsif handle == "past" and tmp <= nowunix %}
+      {% assign print = 'yes' %}
+    {% elsif handle == "all" %}
+      {% assign print = 'yes' %}
+    {% endif %}
+
+    {% if print == "yes" %}
+      <tr>
+        <td>{{ item.semester }}</td>
+        <td>{{ item.institution }}</td>
+        <td>{{ item.level }}</td>
+        <td>{{ item.type }}</td>
+        <td>{{ item.name }}</td>
+        <td>{{ item.teachers }}</td>
+      </tr>
+    {% endif %}
+  {% endfor %}
+{% endcapture %}
+
+{% if rows contains "<tr" %}
 <div class="table-responsive">
   <table class="table table-striped table-hover">
     <thead class="table-light">
@@ -18,30 +46,10 @@
     </thead>
 
     <tbody>
-      {% for item in site.courses reversed %}
-        {% assign print = 'no' %}
-        {% capture tmp %}{{ item.date | date: '%s' }}{% endcapture %}
-        {% assign tmp = tmp | plus: year %} <!-- cast as number -->
-
-        {% if handle == "recent" and tmp >= nowunix %}
-          {% assign print = 'yes' %}
-        {% elsif handle == "past" and tmp <= nowunix %}
-          {% assign print = 'yes' %}
-        {% elsif handle == "all" %}
-          {% assign print = 'yes' %}
-        {% endif %}
-
-        {% if print == "yes" %}
-          <tr>
-            <td>{{ item.semester }}</td>
-            <td>{{ item.institution }}</td>
-            <td>{{ item.level }}</td>
-            <td>{{ item.type }}</td>
-            <td>{{ item.name }}</td>
-            <td>{{ item.teachers }}</td>
-          </tr>
-        {% endif %}
-      {% endfor %}
+      {{ rows }}
     </tbody>
   </table>
 </div><!-- table-responsive -->
+{% else %}
+<p>No courses in the past 12 months.</p>
+{% endif %}
