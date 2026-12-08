@@ -3,7 +3,7 @@ title: "Research Visit at the Cognitive Developmental Robotics Lab, The Universi
 subtitle: 
 
 thumbnail: "2025-11-14-talk-IRCN-The-University-of-Tokyo.png"
-mediapath: "2025-11-14-talk-IRCN-The-University-of-Tokyo.png"
+mediapath: "2025-11-14-IRCN-Tokyo/"
 
 tags: [Visiting Researcher, outreach, networking, talk]
 categories: [news]
