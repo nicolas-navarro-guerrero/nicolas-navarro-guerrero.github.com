@@ -5,18 +5,18 @@ layout: fullwidth
 <div class="row">
     <div class="col-12 col-sm-4 col-md-4">
       {% if page.tags contains "project"%}
-        {% include projects.html section='metadata' page=page %}
+        {% include projects.html section='metadata' %}
       {% endif %}
     </div>
 
     <div class="col-12 col-sm-8 col-md-8">
         {{ content }}
         {% if page.tags contains "project"%}
-          {% include projects.html section='acknowledgments' page=page %}
-          {% include projects.html section='partners' page=page %}
-          {% include projects.html section='sponsors' page=page %}
-          {% include projects.html section='publications' page=page %}
-          {% include projects.html section='carousel' page=page %}
+          {% include projects.html section='acknowledgments' %}
+          {% include projects.html section='partners' %}
+          {% include projects.html section='sponsors' %}
+          {% include projects.html section='publications' %}
+          {% include projects.html section='carousel' %}
         {% endif %}
     </div>
 

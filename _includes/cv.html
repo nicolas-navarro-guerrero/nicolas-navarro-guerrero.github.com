@@ -10,19 +10,11 @@
           {% for role in item.subitems %}
             <tr>
               <td>
-              {% if role.from and role.until %}
-                {% include date-formatting.html date=role.from fmt='month-year' %} – {% include date-formatting.html date=role.until fmt='month-year' %}
-              {% elsif role.from %}
-                {% include date-formatting.html date=role.from fmt='month-year' %}
-              {% elsif role.until %}
-                {% include date-formatting.html date=role.until fmt='month-year' %}
-              {% endif %}
+              {% if role.from %}{% include date-formatting.html date=role.from fmt='month-year' %}{% endif %}
+              {% if role.from and role.until %}–{% endif %}
+              {% if role.until %}{% include date-formatting.html date=role.until fmt='month-year' %}{% endif %}
               </td>
-              {% if role.link %}
-                <td><a href="{{ role.link }}" target="_blank">{{ role.name }}</a><br>{{ role.affiliation }}</td>
-              {% else %}
-                <td>{{ role.name }}<br>{{ role.affiliation }}</td>
-              {% endif %}
+              <td>{% if role.link %}<a href="{{ role.link }}" target="_blank">{{ role.name }}</a>{% else %}{{ role.name }}{% endif %}<br>{{ role.affiliation }}</td>
             </tr>
           {% endfor %}
         </tbody>

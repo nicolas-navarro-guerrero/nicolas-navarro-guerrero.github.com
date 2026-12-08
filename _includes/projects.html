@@ -1,7 +1,5 @@
 {% assign section = include.section | downcase | default: '' %}
 {% assign latest = include.latest | default: -1 %}
-{% assign page = include.page %}
-{% assign featured = include.relatedpapers %}
 {% assign heading_level = include.heading_level | default: 4 %}
 {% assign subheading_level = heading_level | plus: 1 %}
 
@@ -86,15 +84,9 @@
 
 {% elsif section contains 'publications' %}
   {% capture featured_items %}
-      {% for papers in site.publications reversed %}
-        {% if  page.relatedpapers contains papers.citation.bibtex or featured contains papers.citation.bibtex %}
-          <li style="padding-bottom:15px;">
-            {% include publications-citation-style.html param=papers %}
-          </li>
-        {% endif %}
-      {% endfor %}
-      {% for papers in site.pub-collaborations reversed %}
-        {% if  page.relatedpapers contains papers.citation.bibtex or featured contains papers.citation.bibtex %} 
+      {% assign all_papers = site.pub-collaborations | concat: site.publications | reverse %}
+      {% for papers in all_papers %}
+        {% if page.relatedpapers contains papers.citation.bibtex %}
           <li style="padding-bottom:15px;">
             {% include publications-citation-style.html param=papers %}
           </li>
@@ -161,7 +153,7 @@
             {% endif %}
             <p class="card-text">{{ item.date | date_to_string }} &#187; {{ item.enddate | date_to_string }}</p>
           </div>
-          <div class=" bg-transparent border-none text-center pb-2">
+          <div class="bg-transparent text-center pb-2">
             <a href="{{ item.slug }}" class="btn btn-primary">Read more</a>
           </div>
         </div>

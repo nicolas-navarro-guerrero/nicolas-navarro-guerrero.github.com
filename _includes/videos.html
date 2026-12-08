@@ -6,48 +6,31 @@
 {% endif %}
 
 {% assign filtered = site.videos | reverse | slice:0, latest %}
+{% comment %}Reversed, this lists publications first, then collaborations.{% endcomment %}
+{% assign papers = site.pub-collaborations | concat: site.publications | reverse %}
 
 <div class="row row-cols-1 row-cols-md-2 row-cols-lg-2 g-4">
   {% for vids in filtered %}
-    {% if style == 'overview' %}
-      <div class="col">
-        <div class="card mb-3">
-          <div class="ratio ratio-16x9 card-img-top">
-            <iframe src="{{ vids.source }}" {{ vids.iframe }}></iframe>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title h5">{{ vids.title }}</h3>
-            <p class="card-text"><small class="text-muted">recorded and edited: {{ vids.date | date_to_string }}</small></p>
-          </div>
+    <div class="col">
+      <div class="card mb-3">
+        <div class="ratio ratio-16x9 card-img-top">
+          <iframe src="{{ vids.source }}" {{ vids.iframe }}></iframe>
         </div>
-      </div>
-    {% else %}
-      <div class="col">
-        <div class="card mb-3">
-          <div class="ratio ratio-16x9 card-img-top">
-            <iframe src="{{ vids.source }}" {{ vids.iframe }}></iframe>
-          </div>
-          <div class="card-body">
-            <h5 class="card-title">{{ vids.title }}</h5>
-            <p class="card-text"><small class="text-muted">recorded and edited: {{ vids.date | date_to_string }}</small></p>
+        <div class="card-body">
+          {% if style == 'overview' %}<h3 class="card-title h5">{{ vids.title }}</h3>{% else %}<h5 class="card-title">{{ vids.title }}</h5>{% endif %}
+          <p class="card-text"><small class="text-muted">recorded and edited: {{ vids.date | date_to_string }}</small></p>
+          {% unless style == 'overview' %}
             <p class="card-text">{{ vids.description }}</p>
-            {% for item in site.publications reversed %}
+            {% for item in papers %}
               {% if vids.bibtex contains item.citation.bibtex %}
                 <p class="card-text"><small>
                   {% include publications-citation-style.html param=item %}
                 </small></p>
               {% endif %}
             {% endfor %}
-            {% for item in site.pub-collaborations reversed %}
-              {% if vids.bibtex contains item.citation.bibtex %}
-                <p class="card-text"><small>
-                  {% include publications-citation-style.html param=item %}
-                </small></p>
-              {% endif %}
-            {% endfor %}
-          </div>
+          {% endunless %}
         </div>
       </div>
-    {% endif %}
-{% endfor %}
+    </div>
+  {% endfor %}
 </div><!-- row -->

@@ -15,33 +15,23 @@
     {% assign midpoint = total | divided_by: 2.0 | ceil %}
 
     <div class="row">
-      <div class="col-12 col-md-6">
-        <div class="list-group">
-          {% for subitem in item.subitems limit: midpoint %}
-            <a
-              href="{{ subitem.url | escape }}"
-              class="list-group-item list-group-item-action"
-            >
-              {{ subitem.name | escape }}{% if subitem.icon != null %} {{ subitem.icon }}{% endif %}
-            </a>
-          {% endfor %}
-        </div><!-- list-group -->
-      </div><!-- first column -->
-
-      {% if total > midpoint %}
-        <div class="col-12 col-md-6">
-          <div class="list-group">
-            {% for subitem in item.subitems offset: midpoint %}
-              <a
-                href="{{ subitem.url | escape }}"
-                class="list-group-item list-group-item-action"
-              >
-                {{ subitem.name | escape }}{% if subitem.icon != null %} {{ subitem.icon }}{% endif %}
-              </a>
-            {% endfor %}
-          </div><!-- list-group -->
-        </div><!-- second column -->
-      {% endif %}
+      {% for column in (0..1) %}
+        {% assign start = column | times: midpoint %}
+        {% if total > start %}
+          <div class="col-12 col-md-6">
+            <div class="list-group">
+              {% for subitem in item.subitems limit: midpoint offset: start %}
+                <a
+                  href="{{ subitem.url | escape }}"
+                  class="list-group-item list-group-item-action"
+                >
+                  {{ subitem.name | escape }}{% if subitem.icon != null %} {{ subitem.icon }}{% endif %}
+                </a>
+              {% endfor %}
+            </div><!-- list-group -->
+          </div><!-- column -->
+        {% endif %}
+      {% endfor %}
     </div><!-- row -->
     {% endif %}
   {% endif %}

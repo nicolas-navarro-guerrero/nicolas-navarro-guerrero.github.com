@@ -63,8 +63,8 @@ relatedpapers: [ZaiElAmri2026SPLIT, ZaiElAmri2025ACROSS, Josifovski2024Continual
 </div>
 
 <h2 class="h3 pt-5">Recent Projects</h2>
-{% include projects.html page=page latest=4 heading_level=3 %}
+{% include projects.html latest=4 heading_level=3 %}
 
 <p class="mt-4"><a class="btn btn-outline-primary" href="{{ "/research/projects/" | prepend: site.baseurl }}">See all projects</a></p>
 
-{% include projects.html section='publications' page=page relatedpapers=page.relatedpapers %}
+{% include projects.html section='publications' %}
