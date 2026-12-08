@@ -1,153 +1,92 @@
 - name: Publications
   slug: /publications
   id: publications
-  icon:
   submenuitems: 
     - name: "Chronological*"
       slug: /publications/chronological
-      id: publications
-      icon:  
     - name: Upcoming
       slug: /publications/
-      id: publications
-      icon:  
     - name: Journals
       slug: /publications/#journals
-      id: publications
-      icon:  
     - name: Conferences
       slug: /publications/#conferences
-      id: publications
-      icon:  
     - name: Technical Reports
       slug: /publications/#reports
-      id: publications
-      icon:  
     - name: Abstracts
       slug: /publications/#abstracts
-      id: publications
-      icon:  
     - name: Research IDs
       slug: /publications/#ids
-      id: publications
-      icon:  
 
 
 - name: R&D&I
   slug: /research
   id: projects
-  icon: 
   submenuitems: 
     - name: Overview
       slug: /research
-      id: projects
-      icon: 
     - name: Embodiment & Hardware
       slug: /research/embodiment
-      id: projects
-      icon:
     - name: Perception & Representation
       slug: /research/perception
-      id: projects
-      icon:
     - name: Learning & Control
       slug: /research/learning
-      id: projects
-      icon:
     - name: Human-Robot Interaction
       slug: /research/hri
-      id: projects
-      icon:
     - name: Projects
       slug: /research/projects
-      id: projects
-      icon:
 
 
 - name: Teaching
   slug: /teaching
   id: teaching
-  icon: 
   submenuitems: 
     - name: Overview
       slug: /teaching
-      id: teaching
-      icon: 
     - name: Courses
       slug: /teaching/courses
-      id: teaching
-      icon: 
     - name: Thesis Offers
       slug: /teaching/theses#offers
-      id: teaching
-      icon: 
     - name: Supervised Theses
       slug: /teaching/theses#supervised
-      id: teaching
-      icon: 
 
 
 - name: Resources
   slug: /resources
   id: resources
-  icon: 
   submenuitems: 
     - name: Overview
       slug: /resources/
-      id: resources
-      icon: 
     - name: Software
       slug: /resources/materials#software
-      id: resources
-      icon:  
     - name: Datasets and Supplementary Material
       slug: /resources/materials#datasets
-      id: resources
-      icon:  
     - name: Videos
       slug: /resources/videos
-      id: resources
-      icon:  
     - name: Ethics
       slug: /resources/links#ethics
-      id: resources
-      icon:  
     - name: Research Tools
       slug: /resources/links#tools
-      id: resources
-      icon:  
     - name: Thesis resources
       slug: /resources/links#thesis
-      id: resources
-      icon:  
     - name: Scientific Writing
       slug: /resources/links#writing
-      id: resources
-      icon:  
     - name: LaTeX
       slug: /resources/links#latex
-      id: resources
-      icon:  
     - name: Programming
       slug: /resources/links#programming
-      id: resources
-      icon: 
 
 
 - name: News
   slug: /news
   id: news
-  icon: 
 
 
 - name: About
   slug: /about
   id: about
-  icon: 
 
 
 - name: Contact
   slug: /contact
   id: contact
-  icon: 
 
