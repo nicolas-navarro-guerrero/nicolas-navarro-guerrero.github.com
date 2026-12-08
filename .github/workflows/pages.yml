@@ -1,4 +1,4 @@
-# Builds the site with the Jekyll version from Gemfile.lock and deploys it to
+# Builds the site with the newest Jekyll that the Gemfile allows and deploys it to
 # GitHub Pages. Requires Settings > Pages > Source = "GitHub Actions".
 name: Deploy Jekyll site to Pages
 
