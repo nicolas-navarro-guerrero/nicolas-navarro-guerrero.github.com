@@ -1,14 +1,11 @@
 {% assign size = '60px' %}
 {% assign icon_size = '44px' %}
 {% assign handle = include.category | downcase | default: 'all' %}
-{% assign account = include.account | downcase | default: 'all' %}
 
 {% for category in site.data.elsewhere %}
   {% assign tmp = category.name | downcase %}
   {% if tmp contains handle or handle == 'all' %}
       {% for item in category.subitems %}
-        {% assign name = item.name | downcase %}
-        {% if name contains account or account == 'all' %}
         <div class="col-6 col-md-3 d-flex align-items-center justify-content-center">
           <div class="d-flex align-items-center justify-content-center mb-4"
                style="width: 60px; height: 60px; border-radius: 10px; background-color: var(--thumb-bg); transition: all 0.3s ease;"
@@ -35,7 +32,6 @@
             
           </div>
         </div>
-        {% endif %}
       {% endfor %}
   {% endif %}
 {% endfor %}

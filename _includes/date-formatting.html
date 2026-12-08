@@ -1,54 +1,23 @@
-{%- assign formatted_date_input = include.date -%}
-{%- assign formatted_date_format = include.fmt
-  | default: 'full'
-  | strip
-  | downcase
--%}
-
-{%- assign formatted_date_text = formatted_date_input
-  | append: ''
-  | strip
--%}
-{%- assign formatted_date_normalized = formatted_date_text | downcase -%}
+{%- assign formatted_date_text = include.date | append: '' | strip -%}
 
 {%- unless formatted_date_text == '' -%}
+  {%- assign formatted_date_normalized = formatted_date_text | downcase -%}
   {%- if formatted_date_normalized == 'present' -%}
     Present
+  {%- elsif include.fmt == 'month-year' -%}
+    {{- include.date | date: '%b %Y' -}}
   {%- else -%}
-
-    {%- unless formatted_date_format == 'full'
-      or formatted_date_format == 'string'
-      or formatted_date_format == 'month-year'
-    -%}
-      {%- assign formatted_date_format = 'full' -%}
-    {%- endunless -%}
-
-    {%- if formatted_date_format == 'month-year' -%}
-      {{- formatted_date_input | date: '%b %Y' -}}
-    {%- else -%}
-      {%- assign formatted_date_day = formatted_date_input
-        | date: '%-d'
-      -%}
-
-      {%- case formatted_date_day -%}
-        {%- when '1', '21', '31' -%}
-          {%- assign formatted_date_suffix = 'st' -%}
-        {%- when '2', '22' -%}
-          {%- assign formatted_date_suffix = 'nd' -%}
-        {%- when '3', '23' -%}
-          {%- assign formatted_date_suffix = 'rd' -%}
-        {%- else -%}
-          {%- assign formatted_date_suffix = 'th' -%}
-      {%- endcase -%}
-
-      {%- capture formatted_date_result -%}
-        {%- if formatted_date_format == 'full' -%}
-          {{- formatted_date_input | date: '%A' -}},{{ ' ' }}
-        {%- endif -%}
-        {{- formatted_date_day -}}<sup>{{ formatted_date_suffix }}</sup>{{ ' ' }}{{ formatted_date_input | date: '%B %Y' }}
-      {%- endcapture -%}
-
-      {{- formatted_date_result | strip -}}
-    {%- endif -%}
+    {%- assign formatted_date_day = include.date | date: '%-d' -%}
+    {%- case formatted_date_day -%}
+      {%- when '1', '21', '31' -%}
+        {%- assign formatted_date_suffix = 'st' -%}
+      {%- when '2', '22' -%}
+        {%- assign formatted_date_suffix = 'nd' -%}
+      {%- when '3', '23' -%}
+        {%- assign formatted_date_suffix = 'rd' -%}
+      {%- else -%}
+        {%- assign formatted_date_suffix = 'th' -%}
+    {%- endcase -%}
+    {{- formatted_date_day -}}<sup>{{ formatted_date_suffix }}</sup>{{ ' ' }}{{ include.date | date: '%B %Y' }}
   {%- endif -%}
 {%- endunless -%}

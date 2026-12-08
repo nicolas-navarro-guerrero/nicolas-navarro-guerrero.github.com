@@ -1,7 +1,6 @@
-{% assign handle = include.param | downcase | default: 'all' %}
+{% assign handle = include.param | downcase %}
 {% capture nowunix %}{{ 'now' | date: '%s' }}{% endcapture %}
 {% assign nowunix = nowunix | plus: 0 %}  <!-- cast as number -->
-{% assign month = 2592000 %}
 {% assign year = 31104000 %}
 
 {% capture rows %}
@@ -13,8 +12,6 @@
     {% if handle == "recent" and tmp >= nowunix %}
       {% assign print = 'yes' %}
     {% elsif handle == "past" and tmp <= nowunix %}
-      {% assign print = 'yes' %}
-    {% elsif handle == "all" %}
       {% assign print = 'yes' %}
     {% endif %}
 

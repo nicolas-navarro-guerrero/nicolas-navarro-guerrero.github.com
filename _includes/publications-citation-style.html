@@ -24,14 +24,8 @@
 {% if handle.citation.issue != null %}
   no. {{ handle.citation.issue }},
 {% endif %}
-{% assign pagesnumbers = null %}
 {% if handle.citation.page %}
-  {% assign pagesnumbers = handle.citation.page %}
-{% elsif handle.citation.pages %}
-  {% assign pagesnumbers = handle.citation.pages %}
-{% endif %}
-{% if pagesnumbers %}
-  pp. {{ pagesnumbers }}.  
+  pp. {{ handle.citation.page }}.  
 {% endif %}
 
 <!--EVENTPLACE-TITLE-->

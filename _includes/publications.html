@@ -131,17 +131,6 @@ Icon HTML must come from trusted site data. URLs must be trusted/validated.
 
   {% capture pub_rendered_items %}
     {% for item in pub_datafile reversed %}
-      {% assign pub_is_template = false %}
-      {% assign pub_categories = item.categories | join: '|' | downcase | split: '|' %}
-      {% for pub_category in pub_categories %}
-        {% assign pub_category = pub_category | strip %}
-        {% if pub_category == 'template' %}
-          {% assign pub_is_template = true %}
-          {% break %}
-        {% endif %}
-      {% endfor %}
-
-      {% unless pub_is_template %}
         {% assign pub_matches = false %}
         {% if pub_section == '' %}
           {% assign pub_matches = true %}
@@ -193,7 +182,6 @@ Icon HTML must come from trusted site data. URLs must be trusted/validated.
             {% assign pub_rendered_count = pub_rendered_count | plus: 1 %}
           {% endif %}
         {% endif %}
-      {% endunless %}
     {% endfor %}
   {% endcapture %}
 
