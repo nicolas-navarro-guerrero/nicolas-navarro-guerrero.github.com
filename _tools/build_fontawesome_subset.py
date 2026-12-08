@@ -21,7 +21,9 @@ FONTS = ["fa-solid-900", "fa-regular-400", "fa-brands-400"]
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets" / "fontawesome"
 SCAN_DIRS = ["_includes", "_layouts", "_data", "_posts", "assets/js", "research",
-             "resources", "teaching", "publications"]
+             "resources", "teaching", "publications",
+             "_publications", "_pub-collaborations", "_talks", "_media", "_videos",
+             "_courses", "_theses", "_pre-theses", "_thesis-offers"]
 SCAN_FILES = list(ROOT.glob("*.html")) + list(ROOT.glob("*.md"))
 # Class names that are not icons (styles and size/layout modifiers).
 NOT_ICONS = {"solid", "regular", "brands", "fw", "lg", "xs", "sm", "xl", "2xs", "2xl",
@@ -37,7 +39,7 @@ def fetch(url: str) -> bytes:
 def used_icon_names() -> set[str]:
     files = list(SCAN_FILES)
     for d in SCAN_DIRS:
-        files += [p for p in (ROOT / d).rglob("*") if p.suffix in {".html", ".md", ".yml", ".js"}]
+        files += [p for p in (ROOT / d).rglob("*") if p.suffix in {".html", ".md", ".yml", ".js", ".json"}]
     names = set()
     for path in files:
         text = path.read_text(errors="ignore")
