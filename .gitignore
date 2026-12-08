@@ -11,3 +11,5 @@ _site
 _posts/*welcome-to-jekyll*
 
 Gemfile.lock
+
+.vscode/
