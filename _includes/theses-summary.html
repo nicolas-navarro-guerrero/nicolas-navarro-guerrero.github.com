@@ -44,7 +44,7 @@
           {% assign men_subcount = 0 %}
 
           {% for item in site.theses %}
-            {% if item.tags contains {{type}} %}
+            {% if item.tags contains type %}
               {% assign total_subcount = total_subcount | plus: 1 %}
               {% if item.tags contains 'woman' %}
                 {% assign women_subcount = women_subcount | plus: 1 %}
@@ -91,7 +91,7 @@
           {% assign label = labels[idx] %}
           {% for item in site.pre-theses %}
 
-            {% if item.tags contains {{type}} %}
+            {% if item.tags contains type %}
               {% assign total_subcount = total_subcount | plus: 1 %}
               {% if item.tags contains 'woman' %}
                 {% assign women_subcount = women_subcount | plus: 1 %}

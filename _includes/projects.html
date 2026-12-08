@@ -125,27 +125,6 @@
   
 
 
-{% elsif section contains 'themes' %}
-<div class="row row-cols-1 row-cols-md-2 g-4">
-  <div class="col">
-    <div class="card">
-      <img src="https://raw.githubusercontent.com/nicolas-navarro-guerrero/publications/master/2017-04-Navarro-Guerrero2017Improving.jpeg" class="card-img-top" alt="Caption: Inverse Kinematics learning with TD-learning, Copyright: Nicolás Navarro-Guerrero.">
-      <div class="card-body">
-        <h5 class="card-title">Reinforcement Learning</h5>
-        <p class="card-text">Reinforcement learning is one of the key frameworks to enable open-ended learning, and it is the prime technique for decision making, optimal control and autonomous systems. Reinforcement learning techniques are at the core of systems such as AlphaGo and other board games and eSports bots developed by OpenAI and DeepMind...</p>
-      </div>
-    </div>
-  </div>
-  <div class="col">
-    <div class="card">
-      <img src="https://raw.githubusercontent.com/nicolas-navarro-guerrero/publications/master/2018-06-Toprak2018Evaluating.jpeg" class="card-img-top" alt="Caption: Visuo-Haptic Object Recognition systems. Copyright Sibel Toprak">
-      <div class="card-body">
-        <h5 class="card-title">Bio-Inspired Perceptual Systems</h5>
-        <p class="card-text">Perception systems are crucial for the application of any learning algorithm to autonomous systems and automation. For the application of robot reaching and grasping, including smart prosthetics, we develop bio-inspired perceptual systems for haptic and vision...</p>
-      </div>
-    </div>
-  </div>
-</div>
 {% elsif section contains 'carousel' %}
   {% include carousel.html path=page.mediapath title="Gallery" %}
 
@@ -155,7 +134,7 @@
 {% assign projects = site.pages | where_exp: "item", "item.tags contains 'project'" %}
 {% assign projects = projects | sort: "date" | reverse %}
 {% if latest == -1 %}
-  {% assign latest = forloop.length %}
+  {% assign latest = projects.size %}
 {% endif %}
 <div class="row g-3 d-flex justify-content-center">
   {% for item in projects limit:latest %}

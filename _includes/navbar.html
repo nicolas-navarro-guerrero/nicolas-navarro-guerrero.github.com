@@ -57,9 +57,6 @@
                     class="nav-item" 
                   {% endif %}>
                   <a class="nav-link" href="{{ item.slug | prepend: site.baseurl }}" title="{{ item.name }}" style="color: white;">{{ item.name }}
-                  {% if page.slug == item.name %}
-                    <span class="visually-hidden">(current)</span>
-                  {% endif %}
                   </a></li>
             {% endif %}
           {% endfor %}
@@ -75,14 +72,6 @@
   border-radius: 5px;
 }
 
-.btn-darkmode{
-  margin-left: 50px;
-  width: 40px;
-  height:30px;
-  border-radius: 15px;
-  background-color: rgb(70, 66, 66);
-  
-}
 .site-brand {
   color: white;
   font-size: 20px;
