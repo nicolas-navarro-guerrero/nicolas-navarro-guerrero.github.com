@@ -13,7 +13,7 @@
       <h3 class="pt-5">{{ include.title }}</h3>
     {% endif %}
     <div class="container-fluid p-0">
-      <div class="w-100 p-2 bg-white rounded position-relative overflow-hidden"
+      <div class="w-100 {% if type contains 'posts' %}p-1{% else %}p-2{% endif %} bg-white rounded position-relative overflow-hidden"
           style="height: 500px;">
     
         <div id="carousel-indicators" class="carousel slide w-100 h-100" data-bs-ride="carousel" data-bs-interval="10000">

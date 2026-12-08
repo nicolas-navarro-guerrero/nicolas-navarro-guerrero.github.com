@@ -13,7 +13,7 @@
               <img  
                 src="{% if post.thumbnail != null %}{{post.thumbnail_base}}{{ post.thumbnail }}{% else %}/assets/placeholders.svg{% endif %}" 
                 onerror="this.onerror=null; this.src='/assets/placeholders.svg';" 
-                {% if post.thumbnail != null %}class="thumb-bg" {% endif %}style="max-height: 200px; max-width: 100%; height: auto; width: auto; border: none;" alt="thumbnail">
+                {% if post.thumbnail != null %}class="thumb-bg" {% endif %}style="padding: 2px; max-height: 200px; max-width: 100%; height: auto; width: auto; border: none;" alt="thumbnail">
             </div>
             <div class="col-md-9">
                 {% if post.shorttitle %}
@@ -52,7 +52,7 @@
               <img  
                 src="{% if post.thumbnail != null %}{{ post.thumbnail_base }}{{ post.thumbnail }}{% else %}/assets/placeholders.svg{% endif %}" 
                 onerror="this.onerror=null; this.src='/assets/placeholders.svg';" 
-                {% if post.thumbnail != null %}class="thumb-bg" {% endif %}style="max-height: 200px; max-width: 100%; height: auto; width: auto; border: none;" alt="">
+                {% if post.thumbnail != null %}class="thumb-bg" {% endif %}style="padding: 2px; max-height: 200px; max-width: 100%; height: auto; width: auto; border: none;" alt="">
             </div>
             <div class="col-md-9">
               {% include news-icon.html post=post %}
