@@ -9,9 +9,10 @@
 
 
 {% if section contains 'acknowledgment' %}
-  {% if page.acknowledgment != null %}
+  {% assign acknowledgement = page.acknowledgments | default: page.acknowledgment %}
+  {% if acknowledgement %}
     <h3 class="pt-4">Acknowledgements:</h3>
-    {{ page.acknowledgment }}
+    {{ acknowledgement }}
   {% endif %}
 {% elsif section contains 'interests' %}
 <ul>

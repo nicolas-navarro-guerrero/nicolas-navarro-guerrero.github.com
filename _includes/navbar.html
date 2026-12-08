@@ -24,9 +24,13 @@
     </button>
     <div class="collapse navbar-collapse " id="navbarNav">
         <ul class="navbar-nav ms-auto">
+          {% comment %}Whole path segments, so that /news/.../teaching-x does not mark Teaching.{% endcomment %}
+          {% assign here = page.url | remove: "index.html" | remove: ".html" | split: "/" | join: "/" %}
+          {% assign parts = here | split: "/" %}
+          {% assign top = parts[1] | prepend: "/" %}
           {% for item in site.data.navigation %}
             {% if item.submenuitems %}
-              <li {% if page.url contains item.id %}
+              <li {% if top == item.slug %}
                     class="nav-item dropdown active">
                   {% else %}
                     class="nav-item dropdown">
@@ -36,7 +40,8 @@
               </a>
               <div class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-{{ item.id }}">
                 {% for submenu in item.submenuitems %}
-                  <a {% if page.url contains submenu.slug %}
+                  {% assign target = submenu.slug | split: "/" | join: "/" %}
+                  <a {% if here == target %}
                       class="dropdown-item active"
                     {% else %}
                       class="dropdown-item" 
@@ -46,7 +51,7 @@
               </div>
               </li>
             {% else %}
-              <li {% if page.url contains item.slug %}
+              <li {% if top == item.slug %}
                     class="nav-item active" 
                   {% else %}
                     class="nav-item" 
