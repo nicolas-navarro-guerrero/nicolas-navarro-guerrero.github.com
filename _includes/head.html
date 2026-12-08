@@ -69,6 +69,10 @@
     --bs-btn-active-bg: #6ea8fe;
     --bs-btn-active-border-color: #6ea8fe;
   }
+  /* The default link blue is only 4.0:1 on the grey rows of striped tables. */
+  [data-bs-theme="light"] .table-striped {
+    --bs-link-color-rgb: 10, 88, 202;
+  }
   body {
     padding-top: 80px;
     max-width: 960px;
