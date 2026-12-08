@@ -1,0 +1,12 @@
+{% comment %}
+  Credit overlay for one carousel image. Renders nothing unless include.credit
+  has an author or a license. Credits live in _data/credits/<image folder>.yml.
+{% endcomment %}
+{% assign c = include.credit %}
+{% if c.author or c.license %}
+<div class="position-absolute bottom-0 end-0 m-2 px-2 py-1 rounded small text-white bg-dark bg-opacity-75" style="z-index: 2;">
+  {% if c.title %}<span class="d-none d-sm-inline">{{ c.title | escape }}: </span>{% endif %}
+  {% if c.license %}{% if c.license_url %}<a class="link-light" href="{{ c.license_url }}" target="_blank" rel="noopener">{{ c.license | escape }}</a>{% else %}{{ c.license | escape }}{% endif %}{% endif %}
+  {% if c.author %}{% if c.license %} by {% endif %}{% if c.author_url %}<a class="link-light" href="{{ c.author_url }}" target="_blank" rel="noopener">{{ c.author | escape }}</a>{% else %}{{ c.author | escape }}{% endif %}{% endif %}
+</div>
+{% endif %}

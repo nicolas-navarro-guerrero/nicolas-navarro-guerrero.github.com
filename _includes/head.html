@@ -73,6 +73,33 @@
   [data-bs-theme="light"] .table-striped {
     --bs-link-color-rgb: 10, 88, 202;
   }
+  /* Gallery: all slides share one grid cell, so the box is as tall as its tallest image
+     and does not change height between slides. */
+  .gallery .carousel-inner {
+    display: grid;
+    grid-template-columns: 100%;
+  }
+  .gallery .carousel-item {
+    grid-area: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 0;
+    visibility: hidden;
+  }
+  .gallery .carousel-item.active,
+  .gallery .carousel-item-next,
+  .gallery .carousel-item-prev {
+    visibility: visible;
+  }
+  .gallery .carousel-item > div {
+    min-width: 0;
+  }
+  .gallery img {
+    display: block;
+    max-width: 100%;
+    max-height: 500px;
+  }
   body {
     padding-top: 80px;
     max-width: 960px;

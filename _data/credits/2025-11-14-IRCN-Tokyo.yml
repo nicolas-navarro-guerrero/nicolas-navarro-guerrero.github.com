@@ -1,0 +1,14 @@
+# Image credits for the carousel in assets/img/posts/media/2025-11-14-IRCN-Tokyo/
+# One file per image folder, named like the folder. One key per image file name.
+# Fields (all optional; a credit is shown when author or license is set):
+#   title, license, license_url, author, author_url
+#   alt (image description for screen readers; defaults to title, then the file name)
+# Example:
+#   photo.jpg:
+#     title: "Valle Arcoiris at Río Grande, northern Chile"
+#     license: "CC BY-SA 4.0"
+#     license_url: "https://creativecommons.org/licenses/by-sa/4.0/legalcode"
+#     author: "Diego Delso"
+#     author_url: "https://delso.photo/"
+
+2025-11-14-IRCN-Tokyo-IMG_6498.png:
