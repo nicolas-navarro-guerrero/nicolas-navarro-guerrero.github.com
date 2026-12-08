@@ -83,6 +83,9 @@
 {% if handle.citation.URL != null and handle.citation.URL != "" %}
 <a href="{{ handle.citation.URL }}" target="_blank">URL</a>,   
 {%endif%}
+{% if handle.code != null and handle.code != "" %}
+<a href="{{ handle.code }}" target="_blank">Code</a>, 
+{%endif%}
 
 
 
