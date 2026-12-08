@@ -8,10 +8,13 @@ Jekyll::Hooks.register :site, :post_read do |site|
     "relatedmedia" => keys.call("id", "media")
   }
 
-  unknown = (site.pages + site.documents).flat_map do |item|
-    known.flat_map do |field, valid|
-      (Array(item.data[field]) - valid).map { |key| "#{item.relative_path} (#{field}: #{key})" }
-    end
+  check = lambda do |item, field, valid|
+    (Array(item.data[field]) - valid).map { |key| "#{item.relative_path} (#{field}: #{key})" }
   end
+  unknown = (site.pages + site.documents).flat_map do |item|
+    known.flat_map { |field, valid| check.call(item, field, valid) }
+  end
+  # Videos name their papers in `bibtex`. In publications that field holds the URL of a .bib file.
+  unknown += site.collections.fetch("videos").docs.flat_map { |doc| check.call(doc, "bibtex", known["relatedpapers"]) }
   raise Jekyll::Errors::FatalException, "Unknown publication or media keys: #{unknown.join(', ')}" unless unknown.empty?
 end
