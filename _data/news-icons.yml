@@ -1,0 +1,135 @@
+# Icon of a news item (_includes/news-icon.html).
+# The tags of a post are joined and lower-cased. The FIRST rule with a `match` word that
+# appears anywhere in that text (substring) sets the icon, so the order matters:
+# put the specific rules (editorial, session chair) before the general ones (leadership, chair).
+# A post that matches no rule gets `fas fa-asterisk` (set in the include).
+# `icon` is a Font Awesome class. After adding a new icon run
+# `python3 _tools/build_fontawesome_subset.py`.
+# Lines starting with `#` after a rule are unused alternatives.
+
+- match: [membership]
+  icon: fas fa-id-card
+  # fas fa-user-plus
+  # fas fa-handshake
+  # fas fa-id-card-clip
+  # far fa-registered
+  # fas fa-registered
+  # fas fa-sign-in-alt
+
+- match: [editorial]
+  icon: fas fa-pen-nib
+  # fas fa-book-open
+  # fas fa-file-pen
+  # fas fa-feather-pointed
+
+- match: [leadership]
+  icon: fas fa-user-tie
+  # fas fa-flag
+  # fas fa-star
+  # fas fa-people-line
+  # fas fa-compass
+  # fas fa-clipboard-list
+  # fas fa-clipboard-check
+  # fas fa-drafting-compass
+
+- match: [grant]
+  icon: fas fa-hand-holding-dollar
+  # fas fa-coins
+  # fas fa-seedling
+  # fas fa-hand-holding-heart
+  # fas fa-money-bill-alt
+  # fas fa-dollar-sign
+
+- match: [award]
+  icon: fas fa-award
+  # fas fa-medal
+  # fas fa-trophy
+
+- match: [graduation]
+  icon: fas fa-graduation-cap
+  # fas fa-user-graduate
+
+- match: [certificate]
+  icon: fas fa-certificate
+
+- match: [robot]
+  icon: fas fa-robot
+
+- match: [code]
+  icon: fas fa-code
+
+- match: [dataset]
+  icon: fas fa-database
+  # fas fa-photo-video
+
+- match: [talk]
+  icon: fas fa-microphone
+  # fas fa-microphone-lines
+  # fas fa-person-chalkboard
+  # fas fa-microphone-alt
+
+- match: [programme committee]
+  icon: fas fa-clipboard-check
+  # fas fa-file-circle-check
+  # fas fa-list-check
+  # fas fa-scale-balanced
+
+- match: [session chair]
+  icon: fas fa-gavel
+  # fas fa-users-rectangle
+
+# Only `special issue`: a workshop or conference call for papers has the tag `organisation`,
+# which is the same as an "Organiser" post, so tags cannot tell them apart.
+- match: [special issue]
+  icon: fas fa-bullhorn
+  # fas fa-envelope-open-text
+  # fas fa-file-pen
+  # fas fa-book-reader
+
+- match: [tools]
+  icon: fas fa-tools
+
+- match: [survey]
+  icon: fas fa-poll
+
+- match: [press]
+  icon: far fa-newspaper
+
+- match: [participant]
+  icon: fas fa-people-group
+  # fas fa-ticket
+  # fas fa-user-check
+  # fas fa-people-arrows
+  # far fa-id-badge
+
+- match: [visiting]
+  icon: fas fa-suitcase-rolling
+  # fas fa-plane
+  # fas fa-handshake
+  # fas fa-suitcase
+  # fas fa-passport
+
+- match: [network]
+  icon: fas fa-network-wired
+
+- match: [article]
+  icon: fas fa-scroll
+
+- match: [committee, chair, organi]
+  icon: fas fa-users-gear
+  # fas fa-calendar-check
+  # fas fa-sitemap
+  # fas fa-gavel
+  # fas fa-chair
+  # fas fa-calendar-alt
+  # fas fa-list
+  # fas fa-th
+  # fas fa-sort
+
+- match: [lecture]
+  icon: fas fa-chalkboard-teacher
+  # fas fa-person-chalkboard
+  # fas fa-book-open-reader
+
+- match: [outreach]
+  icon: fa-solid fa-people-group

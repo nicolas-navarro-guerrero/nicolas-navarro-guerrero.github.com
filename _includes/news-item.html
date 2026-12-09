@@ -7,8 +7,7 @@
   </div>
   <div class="col-md-9">
     <div class="{{ include.body_class }}">
-      {% include news-icon.html post=include.post %}
-      <h4 class="mb-1"><a href="{{ include.post.url }}">{{ include.post.title }}</a></h4>
+      <h4 class="d-flex gap-2 mb-1">{% include news-icon.html post=include.post %}<a href="{{ include.post.url }}">{{ include.post.title }}</a></h4>
       {% if include.post.subtitle and include.post.subtitle != "" %}<h5 class="text-muted">{{ include.post.subtitle }}</h5>{% endif %}
       <p>{{ include.post.date | date_to_string }} | {% for tag in include.post.tags %}{{ tag | upcase }}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
       {{ include.post.excerpt }}
