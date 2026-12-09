@@ -47,7 +47,7 @@
 <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}">
 
 <!-- Font Awesome Free: self-hosted subset, rebuilt with _tools/build_fontawesome_subset.py -->
-<link rel="stylesheet" href="{{ "/assets/fontawesome/fontawesome.css" | prepend: site.baseurl }}">
+<link rel="stylesheet" href="{{ "/assets/fontawesome/fontawesome.css" | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}">
 <style>
   /* One background for logos and thumbnails, readable for images with transparency in both themes. */
   :root {
